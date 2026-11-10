@@ -7,7 +7,7 @@
             <SettingItemButtonSwitch title="启动时自动检查更新" desc="需要能访问 GitHub" button-text="检查更新" :icon-path="UpdateIconPath" @onButtonClick="showUpdateAlert = true" v-model="isCheckUpdateOnLaunch" />
             <Alert id="update-alert" v-if="showUpdateAlert" @close="!['downloading', 'updating'].includes(updateState) ? (showUpdateAlert = false) : false" title="更新" @vue:mounted="onUpdateAlertMounted">
                 <div class="update-info" v-html="updateInfo"></div>
-                <div class="release-href" v-show="['need_update', 'downloading', 'download_failed', 'update_failed'].includes(updateState)">使用浏览器下载：<a href="https://github.com/Natrium0521/Firefly/releases/latest">GitHub</a></div>
+                <div class="release-href" v-show="['downloading', 'download_failed', 'update_failed'].includes(updateState)">使用浏览器下载：<a href="https://github.com/Natrium0521/Firefly/releases/latest">GitHub</a></div>
                 <div class="download-info" v-show="updateState === 'downloading'">
                     <div class="size">{{ downloadInfoSize }}</div>
                     <div class="speed">{{ downloadInfoSpeed }}</div>
@@ -109,9 +109,6 @@ onMounted(() => {
         isCloseDirectly.value = res['CloseDirectly'];
         isCheckUpdateOnLaunch.value = res['CheckUpdateOnLaunch'];
     });
-    window.fireflyAPI.config.getAppVersion().then((res) => {
-        versionNow = res;
-    });
     if (route.fullPath === '/setting?showUpdate=true') {
         showUpdateAlert.value = true;
         router.replace('/setting');
@@ -125,60 +122,42 @@ const downloadInfoSpeed = ref('');
 const downloadInfoProgress = ref('');
 type UpdateState = 'initial' | 'need_update' | 'is_latest' | 'check_failed' | 'downloading' | 'download_failed' | 'downloaded' | 'updating' | 'update_failed';
 const updateState = ref<UpdateState>('initial');
-let versionNow = '999.999.999.999';
-let asarHash = '';
-const isNewVersion = (version: string) => {
-    if (version.startsWith('v')) {
-        version = version.substring(1);
-    }
-    const versionNowArray = versionNow.split('.').map(Number);
-    const versionArray = version.split('.').map(Number);
-    const maxLength = Math.max(versionNowArray.length, versionArray.length);
-    while (versionNowArray.length < maxLength) versionNowArray.push(0);
-    while (versionArray.length < maxLength) versionArray.push(0);
-    for (let i = 0; i < maxLength; i++) {
-        if (versionNowArray[i] > versionArray[i]) {
-            return false;
-        } else if (versionNowArray[i] < versionArray[i]) {
-            return true;
+const formatSize = (size: number) => {
+    let unit = 'B';
+    ['KB', 'MB', 'GB'].forEach((nextUnit) => {
+        if (size > 1024) {
+            size /= 1024;
+            unit = nextUnit;
         }
-    }
-    return false;
+    });
+    return size.toFixed(2) + unit;
 };
-let downloadLink = '';
-let totalSize = 0;
+
 const doCheck = (useCache: boolean = false) => {
     updateInfo.value = '正在检查更新';
-    fetch('https://api.github.com/repos/Natrium0521/Firefly/releases/latest', useCache ? undefined : { headers: { 'cache-control': 'no-cache' } })
-        .then((res) => res.json())
+    window.fireflyAPI.update
+        .checkUpdate(!useCache)
         .then((res) => {
-            if (res['message'] && res['message'].includes('API rate limit exceeded')) {
-                updateInfo.value = 'API请求次数超限<br>请尝试更换代理或直接访问GitHub';
-                updateState.value = 'check_failed';
-                return;
-            }
-            if (isNewVersion(res['tag_name'])) {
-                const asarAsset = res['assets'].filter((asset: any) => asset['name'].endsWith('.asar')).pop();
-                if (asarAsset) {
-                    asarHash = asarAsset['name'].replace('.asar', '');
-                    totalSize = asarAsset['size'];
-                    downloadLink = asarAsset['browser_download_url'];
-                }
-                const patchAsset = res['assets'].filter((asset: any) => asset['name'] === `${versionNow}_${res['tag_name'].replace('v', '')}.patch`).pop();
-                if (patchAsset) {
-                    totalSize = patchAsset['size'];
-                    downloadLink = patchAsset['browser_download_url'];
-                }
-                if (!downloadLink || !asarHash) {
-                    throw new Error('asar not found');
-                } else {
-                    updateInfo.value = '发现新版 ' + res['tag_name'];
+            const lines: string[] = [];
+            switch (res.state) {
+                case 'need_update': {
+                    lines.push(`发现新版 v${res.latestVersion}`);
+                    if (res.plan) {
+                        lines.push(res.plan.strategy === 'patch' ? `增量更新：${res.plan.patchCount} 个补丁，共 ${formatSize(res.plan.totalSize)}` : `完整更新：共 ${formatSize(res.plan.totalSize)}`);
+                    }
                     updateState.value = 'need_update';
+                    break;
                 }
-            } else {
-                updateInfo.value = '已经是最新版本';
-                updateState.value = 'is_latest';
+                case 'is_latest':
+                    lines.push('已经是最新版本');
+                    updateState.value = 'is_latest';
+                    break;
+                default:
+                    lines.push(res.message);
+                    updateState.value = 'check_failed';
             }
+            if (res.message && res.state !== 'check_failed') lines.push(res.message);
+            updateInfo.value = lines.join('<br>');
         })
         .catch(() => {
             updateInfo.value = '无法获取最新版本<br>请检查网络连接';
@@ -190,70 +169,38 @@ const doDownload = () => {
     downloadInfoSize.value = '';
     downloadInfoSpeed.value = '';
     downloadInfoProgress.value = '0';
-    window.fireflyAPI.update.doDownload(downloadLink);
+    window.fireflyAPI.update.doDownload();
     updateInfo.value = '准备下载';
     updateState.value = 'downloading';
     downloadTimer = setInterval(() => {
         window.fireflyAPI.update.getDownloadInfo().then((info) => {
-            if (info.state) {
-                info.progress ??= 0;
-                info.speed ??= 0;
-                switch (info.state) {
-                    case 'downloading':
-                        updateInfo.value = '下载中';
-                        updateState.value = 'downloading';
-                        break;
-                    case 'downloaded':
-                        updateInfo.value = '下载完成';
-                        updateState.value = 'downloaded';
-                        break;
-                    case 'cancelled':
-                        updateInfo.value = '下载失败：已取消';
-                        updateState.value = 'download_failed';
-                        break;
-                    case 'interrupted':
-                    case 'failed':
-                        updateInfo.value = '下载失败';
-                        updateState.value = 'download_failed';
-                }
-                if (info.state !== 'downloading') clearInterval(downloadTimer);
-                downloadInfoProgress.value = (info.progress * 100).toFixed(2);
-                let unit = 'B/s';
-                let speed = ~~info.speed;
-                if (speed > 1024) {
-                    unit = 'KB/s';
-                    speed = speed / 1024;
-                }
-                if (speed > 1024) {
-                    unit = 'MB/s';
-                    speed = speed / 1024;
-                }
-                if (speed > 1024) {
-                    unit = 'GB/s';
-                    speed = speed / 1024;
-                }
-                downloadInfoSpeed.value = speed.toFixed(2) + unit;
-                unit = 'B';
-                let size = ~~(totalSize * info.progress);
-                if (size > 1024) {
-                    unit = 'KB';
-                    size = size / 1024;
-                }
-                if (size > 1024) {
-                    unit = 'MB';
-                    size = size / 1024;
-                }
-                if (size > 1024) {
-                    unit = 'GB';
-                    size = size / 1024;
-                }
-                downloadInfoSize.value = size.toFixed(2) + unit;
+            if (!info.state) return;
+            switch (info.state) {
+                case 'downloading':
+                    updateInfo.value = info.fileCount > 1 ? `下载中（${info.fileIndex}/${info.fileCount}）` : '下载中';
+                    updateState.value = 'downloading';
+                    break;
+                case 'downloaded':
+                    updateInfo.value = '下载完成';
+                    updateState.value = 'downloaded';
+                    break;
+                case 'cancelled':
+                    updateInfo.value = '下载失败：已取消';
+                    updateState.value = 'download_failed';
+                    break;
+                default:
+                    updateInfo.value = '下载失败';
+                    updateState.value = 'download_failed';
             }
+            if (info.state !== 'downloading') clearInterval(downloadTimer);
+            downloadInfoProgress.value = (info.progress * 100).toFixed(2);
+            downloadInfoSize.value = `${formatSize(info.downloadedSize)} / ${formatSize(info.totalSize)}`;
+            downloadInfoSpeed.value = formatSize(info.speed) + '/s';
         });
     }, 250);
 };
 const doUpdate = () => {
-    window.fireflyAPI.update.doUpdate(asarHash).then((res) => {
+    window.fireflyAPI.update.doUpdate().then((res) => {
         switch (res) {
             case 'patch failed':
                 updateInfo.value = '更新失败：补丁失败，请前往 GitHub 下载';

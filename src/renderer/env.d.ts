@@ -40,10 +40,11 @@ declare interface Window {
             getGachaURL: (server?: 'cn' | 'global') => Promise<unknown>;
         };
         update: {
-            doDownload: (url: string) => Promise<void>;
-            getDownloadInfo: () => Promise<{ progress: number; speed: number; state: undefined | 'downloading' | 'downloaded' | 'cancelled' | 'interrupted' | 'failed' }>;
+            checkUpdate: (force?: boolean) => Promise<UpdateCheckResult>;
+            doDownload: () => Promise<void>;
+            getDownloadInfo: () => Promise<UpdateDownloadInfo>;
             cancelDownload: () => Promise<void>;
-            doUpdate: (hash: string) => Promise<'patch failed' | 'no update file' | 'CRC32 verification failed' | 'updating'>;
+            doUpdate: () => Promise<UpdateResult>;
         };
 
         openURL: (url: string) => void;
