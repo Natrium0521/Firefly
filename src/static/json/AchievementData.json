@@ -35392,11 +35392,14 @@
     "HideAchievementDesc": {
       "Hash": "14424880312593460928"
     },
+    "AchievementDescPS": {
+      "Hash": "11447060353772939597"
+    },
     "ParamList": [],
     "Priority": 8251,
     "Rarity": "Mid",
     "ShowType": "HiddenDesc",
-    "PSTrophyID": ""
+    "PSTrophyID": "0089"
   },
   "4075501": {
     "AchievementID": 4075501,
@@ -36233,10 +36236,13 @@
     "AchievementDesc": {
       "Hash": "7386835524800132432"
     },
+    "AchievementDescPS": {
+      "Hash": "18420159327854797201"
+    },
     "ParamList": [],
     "Priority": 8246,
     "Rarity": "Mid",
-    "PSTrophyID": ""
+    "PSTrophyID": "0090"
   },
   "4045604": {
     "AchievementID": 4045604,
@@ -36267,6 +36273,796 @@
     },
     "ParamList": [],
     "Priority": 6370,
+    "Rarity": "Low",
+    "PSTrophyID": ""
+  },
+  "4045701": {
+    "AchievementID": 4045701,
+    "SeriesID": 4,
+    "QuestID": 4045701,
+    "LinearQuestID": 4045701,
+    "AchievementTitle": {
+      "Hash": "14231763793221765126"
+    },
+    "AchievementDesc": {
+      "Hash": "7438984697685867011"
+    },
+    "HideAchievementDesc": {
+      "Hash": "14458237117016244435"
+    },
+    "ParamList": [],
+    "Priority": 6337,
+    "Rarity": "Low",
+    "ShowType": "HiddenDesc",
+    "PSTrophyID": ""
+  },
+  "4045702": {
+    "AchievementID": 4045702,
+    "SeriesID": 4,
+    "QuestID": 4045702,
+    "LinearQuestID": 4045702,
+    "AchievementTitle": {
+      "Hash": "6093164496640946499"
+    },
+    "AchievementDesc": {
+      "Hash": "8482168957364859519"
+    },
+    "HideAchievementDesc": {
+      "Hash": "12817353536402197848"
+    },
+    "ParamList": [
+      {
+        "Value": 220
+      }
+    ],
+    "Priority": 6336,
+    "Rarity": "Low",
+    "ShowType": "HiddenDesc",
+    "PSTrophyID": ""
+  },
+  "4075701": {
+    "AchievementID": 4075701,
+    "SeriesID": 7,
+    "QuestID": 4075701,
+    "LinearQuestID": 4075701,
+    "AchievementTitle": {
+      "Hash": "8148810693081363129"
+    },
+    "AchievementDesc": {
+      "Hash": "4193810884717682580"
+    },
+    "ParamList": [],
+    "Priority": 6402,
+    "Rarity": "Low",
+    "PSTrophyID": ""
+  },
+  "4055701": {
+    "AchievementID": 4055701,
+    "SeriesID": 5,
+    "QuestID": 4055701,
+    "LinearQuestID": 4055701,
+    "AchievementTitle": {
+      "Hash": "14423144520625769645"
+    },
+    "AchievementDesc": {
+      "Hash": "17475369550459370879"
+    },
+    "HideAchievementDesc": {
+      "Hash": "14315672419370940499"
+    },
+    "ParamList": [],
+    "Priority": 2683,
+    "Rarity": "Low",
+    "ShowType": "HiddenDesc",
+    "PSTrophyID": ""
+  },
+  "4055702": {
+    "AchievementID": 4055702,
+    "SeriesID": 5,
+    "QuestID": 4055702,
+    "LinearQuestID": 4055702,
+    "AchievementTitle": {
+      "Hash": "11004838932127995867"
+    },
+    "AchievementDesc": {
+      "Hash": "13383391548744526222"
+    },
+    "HideAchievementDesc": {
+      "Hash": "12729102033904901535"
+    },
+    "ParamList": [],
+    "Priority": 2682,
+    "Rarity": "Low",
+    "ShowType": "HiddenDesc",
+    "PSTrophyID": ""
+  },
+  "4055703": {
+    "AchievementID": 4055703,
+    "SeriesID": 5,
+    "QuestID": 4055703,
+    "LinearQuestID": 4055703,
+    "AchievementTitle": {
+      "Hash": "1481726919319943679"
+    },
+    "AchievementDesc": {
+      "Hash": "3690848553032306615"
+    },
+    "ParamList": [],
+    "Priority": 2681,
+    "Rarity": "Low",
+    "PSTrophyID": ""
+  },
+  "4055704": {
+    "AchievementID": 4055704,
+    "SeriesID": 5,
+    "QuestID": 4055704,
+    "LinearQuestID": 4055704,
+    "AchievementTitle": {
+      "Hash": "7340157363660899581"
+    },
+    "AchievementDesc": {
+      "Hash": "7724846056872085840"
+    },
+    "HideAchievementDesc": {
+      "Hash": "16718451157504689086"
+    },
+    "ParamList": [],
+    "Priority": 2680,
+    "Rarity": "Low",
+    "ShowType": "HiddenDesc",
+    "PSTrophyID": ""
+  },
+  "4055705": {
+    "AchievementID": 4055705,
+    "SeriesID": 5,
+    "QuestID": 4055705,
+    "LinearQuestID": 4055705,
+    "AchievementTitle": {
+      "Hash": "13503786689166039690"
+    },
+    "AchievementDesc": {
+      "Hash": "3707412301419092170"
+    },
+    "HideAchievementDesc": {
+      "Hash": "9462163584806496057"
+    },
+    "ParamList": [],
+    "Priority": 2679,
+    "Rarity": "Low",
+    "ShowType": "HiddenDesc",
+    "PSTrophyID": ""
+  },
+  "4055706": {
+    "AchievementID": 4055706,
+    "SeriesID": 5,
+    "QuestID": 4055706,
+    "LinearQuestID": 4055706,
+    "AchievementTitle": {
+      "Hash": "10216331277852832322"
+    },
+    "AchievementDesc": {
+      "Hash": "6240132883878952820"
+    },
+    "HideAchievementDesc": {
+      "Hash": "1035828671386878582"
+    },
+    "ParamList": [],
+    "Priority": 2678,
+    "Rarity": "Low",
+    "ShowType": "HiddenDesc",
+    "PSTrophyID": ""
+  },
+  "4035701": {
+    "AchievementID": 4035701,
+    "SeriesID": 3,
+    "QuestID": 4035701,
+    "LinearQuestID": 4035701,
+    "AchievementTitle": {
+      "Hash": "8392591081442010188"
+    },
+    "AchievementDesc": {
+      "Hash": "6828239042752222972"
+    },
+    "HideAchievementDesc": {
+      "Hash": "4492334611947459579"
+    },
+    "ParamList": [],
+    "Priority": 8227,
+    "Rarity": "Mid",
+    "ShowType": "HiddenDesc",
+    "PSTrophyID": ""
+  },
+  "4035702": {
+    "AchievementID": 4035702,
+    "SeriesID": 3,
+    "QuestID": 4035702,
+    "LinearQuestID": 4035702,
+    "AchievementTitle": {
+      "Hash": "4156148385674700558"
+    },
+    "AchievementDesc": {
+      "Hash": "9191203985397977466"
+    },
+    "HideAchievementDesc": {
+      "Hash": "11048584816004729555"
+    },
+    "ParamList": [],
+    "Priority": 8226,
+    "Rarity": "Mid",
+    "ShowType": "HiddenDesc",
+    "PSTrophyID": ""
+  },
+  "4035703": {
+    "AchievementID": 4035703,
+    "SeriesID": 3,
+    "QuestID": 4035703,
+    "LinearQuestID": 4035703,
+    "AchievementTitle": {
+      "Hash": "13558741827633272875"
+    },
+    "AchievementDesc": {
+      "Hash": "14373760731201658785"
+    },
+    "HideAchievementDesc": {
+      "Hash": "4199889978427095451"
+    },
+    "ParamList": [],
+    "Priority": 8225,
+    "Rarity": "Mid",
+    "ShowType": "HiddenDesc",
+    "PSTrophyID": ""
+  },
+  "4035704": {
+    "AchievementID": 4035704,
+    "SeriesID": 3,
+    "QuestID": 4035704,
+    "LinearQuestID": 4035704,
+    "AchievementTitle": {
+      "Hash": "17980708507673773124"
+    },
+    "AchievementDesc": {
+      "Hash": "13792670915363272944"
+    },
+    "HideAchievementDesc": {
+      "Hash": "3768436290830341381"
+    },
+    "ParamList": [],
+    "Priority": 8224,
+    "Rarity": "Mid",
+    "ShowType": "HiddenDesc",
+    "PSTrophyID": ""
+  },
+  "4035705": {
+    "AchievementID": 4035705,
+    "SeriesID": 3,
+    "QuestID": 4035705,
+    "LinearQuestID": 4035705,
+    "AchievementTitle": {
+      "Hash": "16572245249011782943"
+    },
+    "AchievementDesc": {
+      "Hash": "6607065550685335187"
+    },
+    "HideAchievementDesc": {
+      "Hash": "16223133734583153091"
+    },
+    "ParamList": [],
+    "Priority": 8223,
+    "Rarity": "Mid",
+    "ShowType": "HiddenDesc",
+    "PSTrophyID": ""
+  },
+  "4035706": {
+    "AchievementID": 4035706,
+    "SeriesID": 3,
+    "QuestID": 4035706,
+    "LinearQuestID": 4035706,
+    "AchievementTitle": {
+      "Hash": "10318041042066351448"
+    },
+    "AchievementDesc": {
+      "Hash": "11163084277968697913"
+    },
+    "HideAchievementDesc": {
+      "Hash": "1805928032945781651"
+    },
+    "ParamList": [],
+    "Priority": 8222,
+    "Rarity": "Mid",
+    "ShowType": "HiddenDesc",
+    "PSTrophyID": ""
+  },
+  "4075702": {
+    "AchievementID": 4075702,
+    "SeriesID": 7,
+    "QuestID": 4075702,
+    "LinearQuestID": 4075702,
+    "AchievementTitle": {
+      "Hash": "6551249368697636360"
+    },
+    "AchievementDesc": {
+      "Hash": "3954463290623766074"
+    },
+    "ParamList": [
+      {
+        "Value": 8
+      }
+    ],
+    "Priority": 6401,
+    "Rarity": "Low",
+    "PSTrophyID": ""
+  },
+  "4075703": {
+    "AchievementID": 4075703,
+    "SeriesID": 7,
+    "QuestID": 4075703,
+    "LinearQuestID": 4075703,
+    "AchievementTitle": {
+      "Hash": "1889578163398616583"
+    },
+    "AchievementDesc": {
+      "Hash": "6708747355829833196"
+    },
+    "HideAchievementDesc": {
+      "Hash": "5139919444152155212"
+    },
+    "ParamList": [
+      {
+        "Value": 3
+      },
+      {
+        "Value": 1
+      }
+    ],
+    "Priority": 6400,
+    "Rarity": "Low",
+    "ShowType": "HiddenDesc",
+    "PSTrophyID": ""
+  },
+  "4075704": {
+    "AchievementID": 4075704,
+    "SeriesID": 7,
+    "QuestID": 4075704,
+    "LinearQuestID": 4075704,
+    "AchievementTitle": {
+      "Hash": "8095729221822336651"
+    },
+    "AchievementDesc": {
+      "Hash": "652140021285032726"
+    },
+    "ParamList": [],
+    "Priority": 6399,
+    "Rarity": "Low",
+    "PSTrophyID": ""
+  },
+  "4035707": {
+    "AchievementID": 4035707,
+    "SeriesID": 3,
+    "QuestID": 4035707,
+    "LinearQuestID": 4035707,
+    "AchievementTitle": {
+      "Hash": "5240339293829733839"
+    },
+    "AchievementDesc": {
+      "Hash": "13682735312724873473"
+    },
+    "AchievementDescPS": {
+      "Hash": "8644430968182755533"
+    },
+    "ParamList": [],
+    "Priority": 8221,
+    "Rarity": "High",
+    "PSTrophyID": "0091"
+  },
+  "4045703": {
+    "AchievementID": 4045703,
+    "SeriesID": 4,
+    "QuestID": 4045703,
+    "LinearQuestID": 4045703,
+    "AchievementTitle": {
+      "Hash": "775040035562879329"
+    },
+    "AchievementDesc": {
+      "Hash": "9653221583160747687"
+    },
+    "ParamList": [],
+    "Priority": 6335,
+    "Rarity": "Low",
+    "PSTrophyID": ""
+  },
+  "4045704": {
+    "AchievementID": 4045704,
+    "SeriesID": 4,
+    "QuestID": 4045704,
+    "LinearQuestID": 4045704,
+    "AchievementTitle": {
+      "Hash": "4019049843983627839"
+    },
+    "AchievementDesc": {
+      "Hash": "6986746578584561736"
+    },
+    "ParamList": [],
+    "Priority": 6334,
+    "Rarity": "Low",
+    "PSTrophyID": ""
+  },
+  "4045705": {
+    "AchievementID": 4045705,
+    "SeriesID": 4,
+    "QuestID": 4045705,
+    "LinearQuestID": 4045705,
+    "AchievementTitle": {
+      "Hash": "5761217116580745620"
+    },
+    "AchievementDesc": {
+      "Hash": "8452332218366913157"
+    },
+    "ParamList": [],
+    "Priority": 6333,
+    "Rarity": "Low",
+    "PSTrophyID": ""
+  },
+  "4045706": {
+    "AchievementID": 4045706,
+    "SeriesID": 4,
+    "QuestID": 4045706,
+    "LinearQuestID": 4045706,
+    "AchievementTitle": {
+      "Hash": "16750970705077283821"
+    },
+    "AchievementDesc": {
+      "Hash": "5746799002551161935"
+    },
+    "ParamList": [],
+    "Priority": 6332,
+    "Rarity": "Low",
+    "PSTrophyID": ""
+  },
+  "4045707": {
+    "AchievementID": 4045707,
+    "SeriesID": 4,
+    "QuestID": 4045707,
+    "LinearQuestID": 4045707,
+    "AchievementTitle": {
+      "Hash": "41757188048262694"
+    },
+    "AchievementDesc": {
+      "Hash": "13703664312372312928"
+    },
+    "HideAchievementDesc": {
+      "Hash": "1117261568895958646"
+    },
+    "ParamList": [],
+    "Priority": 6331,
+    "Rarity": "Low",
+    "ShowType": "HiddenDesc",
+    "PSTrophyID": ""
+  },
+  "4045708": {
+    "AchievementID": 4045708,
+    "SeriesID": 4,
+    "QuestID": 4045708,
+    "LinearQuestID": 4045708,
+    "AchievementTitle": {
+      "Hash": "18298930161643673986"
+    },
+    "AchievementDesc": {
+      "Hash": "15423216929275976021"
+    },
+    "ParamList": [],
+    "Priority": 6330,
+    "Rarity": "Low",
+    "PSTrophyID": ""
+  },
+  "4035708": {
+    "AchievementID": 4035708,
+    "SeriesID": 3,
+    "QuestID": 4035708,
+    "LinearQuestID": 4035708,
+    "AchievementTitle": {
+      "Hash": "4126863843857906598"
+    },
+    "AchievementDesc": {
+      "Hash": "10811233522527476465"
+    },
+    "ParamList": [],
+    "Priority": 8220,
+    "Rarity": "Mid",
+    "PSTrophyID": ""
+  },
+  "4035709": {
+    "AchievementID": 4035709,
+    "SeriesID": 3,
+    "QuestID": 4035709,
+    "LinearQuestID": 4035709,
+    "AchievementTitle": {
+      "Hash": "11528369771486019055"
+    },
+    "AchievementDesc": {
+      "Hash": "762893351152912434"
+    },
+    "ParamList": [],
+    "Priority": 8219,
+    "Rarity": "Mid",
+    "PSTrophyID": ""
+  },
+  "4045709": {
+    "AchievementID": 4045709,
+    "SeriesID": 4,
+    "QuestID": 4045709,
+    "LinearQuestID": 4045709,
+    "AchievementTitle": {
+      "Hash": "9156538112135631003"
+    },
+    "AchievementDesc": {
+      "Hash": "9102518186330397123"
+    },
+    "HideAchievementDesc": {
+      "Hash": "18392771340280284056"
+    },
+    "ParamList": [],
+    "Priority": 6329,
+    "Rarity": "Low",
+    "ShowType": "HiddenDesc",
+    "PSTrophyID": ""
+  },
+  "4045712": {
+    "AchievementID": 4045712,
+    "SeriesID": 4,
+    "QuestID": 4045712,
+    "LinearQuestID": 4045712,
+    "AchievementTitle": {
+      "Hash": "10477959963155338973"
+    },
+    "AchievementDesc": {
+      "Hash": "13774202858104736210"
+    },
+    "ParamList": [],
+    "Priority": 6328,
+    "Rarity": "Low",
+    "PSTrophyID": ""
+  },
+  "4045713": {
+    "AchievementID": 4045713,
+    "SeriesID": 4,
+    "QuestID": 4045713,
+    "LinearQuestID": 4045713,
+    "AchievementTitle": {
+      "Hash": "17735767621306750427"
+    },
+    "AchievementDesc": {
+      "Hash": "14774645737391401450"
+    },
+    "ParamList": [],
+    "Priority": 6327,
+    "Rarity": "Low",
+    "PSTrophyID": ""
+  },
+  "4045714": {
+    "AchievementID": 4045714,
+    "SeriesID": 4,
+    "QuestID": 4045714,
+    "LinearQuestID": 4045714,
+    "AchievementTitle": {
+      "Hash": "5284646269965603066"
+    },
+    "AchievementDesc": {
+      "Hash": "10122535802574738065"
+    },
+    "HideAchievementDesc": {
+      "Hash": "718108179204983992"
+    },
+    "ParamList": [],
+    "Priority": 6326,
+    "Rarity": "Low",
+    "ShowType": "HiddenDesc",
+    "PSTrophyID": ""
+  },
+  "4045715": {
+    "AchievementID": 4045715,
+    "SeriesID": 4,
+    "QuestID": 4045715,
+    "LinearQuestID": 4045715,
+    "AchievementTitle": {
+      "Hash": "7436104127985897854"
+    },
+    "AchievementDesc": {
+      "Hash": "16514837403280232052"
+    },
+    "ParamList": [],
+    "Priority": 6325,
+    "Rarity": "Low",
+    "PSTrophyID": ""
+  },
+  "4045716": {
+    "AchievementID": 4045716,
+    "SeriesID": 4,
+    "QuestID": 4045716,
+    "LinearQuestID": 4045716,
+    "AchievementTitle": {
+      "Hash": "15986870764944317251"
+    },
+    "AchievementDesc": {
+      "Hash": "5564136236587932066"
+    },
+    "ParamList": [],
+    "Priority": 6324,
+    "Rarity": "Low",
+    "PSTrophyID": ""
+  },
+  "4075705": {
+    "AchievementID": 4075705,
+    "SeriesID": 7,
+    "QuestID": 4075705,
+    "LinearQuestID": 4075705,
+    "AchievementTitle": {
+      "Hash": "18201051998020597891"
+    },
+    "AchievementDesc": {
+      "Hash": "4761492868070017745"
+    },
+    "ParamList": [],
+    "Priority": 6398,
+    "Rarity": "Low",
+    "PSTrophyID": ""
+  },
+  "4075706": {
+    "AchievementID": 4075706,
+    "SeriesID": 7,
+    "QuestID": 4075706,
+    "LinearQuestID": 4075706,
+    "AchievementTitle": {
+      "Hash": "11520111632773048345"
+    },
+    "AchievementDesc": {
+      "Hash": "9238674194665325630"
+    },
+    "ParamList": [],
+    "Priority": 6397,
+    "Rarity": "Low",
+    "PSTrophyID": ""
+  },
+  "4075707": {
+    "AchievementID": 4075707,
+    "SeriesID": 7,
+    "QuestID": 4075707,
+    "LinearQuestID": 4075707,
+    "AchievementTitle": {
+      "Hash": "16992912315178912608"
+    },
+    "AchievementDesc": {
+      "Hash": "17112793958781823662"
+    },
+    "ParamList": [],
+    "Priority": 6396,
+    "Rarity": "Low",
+    "PSTrophyID": ""
+  },
+  "4045717": {
+    "AchievementID": 4045717,
+    "SeriesID": 4,
+    "QuestID": 4045717,
+    "LinearQuestID": 4045717,
+    "AchievementTitle": {
+      "Hash": "12726354942157985860"
+    },
+    "AchievementDesc": {
+      "Hash": "14377057053350095391"
+    },
+    "ParamList": [],
+    "Priority": 6323,
+    "Rarity": "Mid",
+    "PSTrophyID": ""
+  },
+  "4055711": {
+    "AchievementID": 4055711,
+    "SeriesID": 5,
+    "QuestID": 4055711,
+    "LinearQuestID": 4055711,
+    "AchievementTitle": {
+      "Hash": "307002261850182903"
+    },
+    "AchievementDesc": {
+      "Hash": "14235795379252943465"
+    },
+    "HideAchievementDesc": {
+      "Hash": "17152265969922713653"
+    },
+    "ParamList": [],
+    "Priority": 2677,
+    "Rarity": "Low",
+    "ShowType": "HiddenDesc",
+    "PSTrophyID": ""
+  },
+  "4055712": {
+    "AchievementID": 4055712,
+    "SeriesID": 5,
+    "QuestID": 4055712,
+    "LinearQuestID": 4055712,
+    "AchievementTitle": {
+      "Hash": "5239819340559622308"
+    },
+    "AchievementDesc": {
+      "Hash": "276307810103427197"
+    },
+    "HideAchievementDesc": {
+      "Hash": "7213225687914582958"
+    },
+    "ParamList": [],
+    "Priority": 2676,
+    "Rarity": "Low",
+    "ShowType": "HiddenDesc",
+    "PSTrophyID": ""
+  },
+  "4055713": {
+    "AchievementID": 4055713,
+    "SeriesID": 5,
+    "QuestID": 4055713,
+    "LinearQuestID": 4055713,
+    "AchievementTitle": {
+      "Hash": "11625333251247745808"
+    },
+    "AchievementDesc": {
+      "Hash": "14978095344360311424"
+    },
+    "HideAchievementDesc": {
+      "Hash": "16295091710064440580"
+    },
+    "ParamList": [],
+    "Priority": 2675,
+    "Rarity": "Low",
+    "ShowType": "HiddenDesc",
+    "PSTrophyID": ""
+  },
+  "4055714": {
+    "AchievementID": 4055714,
+    "SeriesID": 5,
+    "QuestID": 4055714,
+    "LinearQuestID": 4055714,
+    "AchievementTitle": {
+      "Hash": "13544833508571607246"
+    },
+    "AchievementDesc": {
+      "Hash": "3628339260595667127"
+    },
+    "HideAchievementDesc": {
+      "Hash": "15267574987396237207"
+    },
+    "ParamList": [],
+    "Priority": 2674,
+    "Rarity": "Low",
+    "ShowType": "HiddenDesc",
+    "PSTrophyID": ""
+  },
+  "4045718": {
+    "AchievementID": 4045718,
+    "SeriesID": 4,
+    "QuestID": 4045718,
+    "LinearQuestID": 4045718,
+    "AchievementTitle": {
+      "Hash": "3359281480507357720"
+    },
+    "AchievementDesc": {
+      "Hash": "807885135347470217"
+    },
+    "ParamList": [],
+    "Priority": 6322,
+    "Rarity": "Low",
+    "PSTrophyID": ""
+  },
+  "4045719": {
+    "AchievementID": 4045719,
+    "SeriesID": 4,
+    "QuestID": 4045719,
+    "LinearQuestID": 4045719,
+    "AchievementTitle": {
+      "Hash": "18236786462928530745"
+    },
+    "AchievementDesc": {
+      "Hash": "5975878008624664165"
+    },
+    "ParamList": [],
+    "Priority": 6321,
     "Rarity": "Low",
     "PSTrophyID": ""
   }
