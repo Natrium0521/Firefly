@@ -4484,5 +4484,125 @@
             21020,
             21047
         ]
+    },
+    "2149": {
+        "GachaID": 2149,
+        "GachaType": "AvatarUp",
+        "Version": "4.8",
+        "StartTime": "2026-12-23 09:00:00",
+        "EndTime": "2027-02-01 03:59:00",
+        "UpItems5": [
+            1514
+        ],
+        "UpItems4": [
+            1105,
+            1106,
+            1215
+        ]
+    },
+    "3149": {
+        "GachaID": 3149,
+        "GachaType": "WeaponUp",
+        "Version": "4.8",
+        "StartTime": "2026-12-23 09:00:00",
+        "EndTime": "2027-02-01 03:59:00",
+        "UpItems5": [
+            23066
+        ],
+        "UpItems4": [
+            21013,
+            21015,
+            21043
+        ]
+    },
+    "2150": {
+        "GachaID": 2150,
+        "GachaType": "AvatarUp",
+        "Version": "4.8",
+        "StartTime": "2026-12-23 09:00:00",
+        "EndTime": "2027-02-01 03:59:00",
+        "UpItems5": [
+            1515
+        ],
+        "UpItems4": [
+            1105,
+            1106,
+            1215
+        ]
+    },
+    "3150": {
+        "GachaID": 3150,
+        "GachaType": "WeaponUp",
+        "Version": "4.8",
+        "StartTime": "2026-12-23 09:00:00",
+        "EndTime": "2027-02-01 03:59:00",
+        "UpItems5": [
+            23067
+        ],
+        "UpItems4": [
+            21013,
+            21015,
+            21043
+        ]
+    },
+    "2151": {
+        "GachaID": 2151,
+        "GachaType": "AvatarUp",
+        "Version": "4.8",
+        "StartTime": "2026-12-23 09:00:00",
+        "EndTime": "2027-01-13 11:59:00",
+        "UpItems5": [
+            1512
+        ],
+        "UpItems4": [
+            1105,
+            1106,
+            1215
+        ]
+    },
+    "3151": {
+        "GachaID": 3151,
+        "GachaType": "WeaponUp",
+        "Version": "4.8",
+        "StartTime": "2026-12-23 09:00:00",
+        "EndTime": "2027-01-13 11:59:00",
+        "UpItems5": [
+            23063
+        ],
+        "UpItems4": [
+            21013,
+            21015,
+            21043
+        ]
+    },
+    "2152": {
+        "GachaID": 2152,
+        "GachaType": "AvatarUp",
+        "Version": "4.8",
+        "StartTime": "2027-01-13 12:00:00",
+        "EndTime": "2027-02-01 03:59:00",
+        "UpItems5": [
+            1513
+        ],
+        "UpItems4": [
+            1105,
+            1106,
+            1215
+        ]
+    },
+    "3152": {
+        "GachaID": 3152,
+        "GachaType": "WeaponUp",
+        "Version": "4.8",
+        "StartTime": "2027-01-13 12:00:00",
+        "EndTime": "2027-02-01 03:59:00",
+        "UpItems5": [
+            23064
+        ],
+        "UpItems4": [
+            21013,
+            21015,
+            21043
+        ]
     }
 }

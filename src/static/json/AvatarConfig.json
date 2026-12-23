@@ -56,39 +56,7 @@
     "AvatarCutinFrontImgPath": "SpriteOutput/AvatarDrawCard/1001.png",
     "AvatarCutinIntroText": {
       "Hash": "7663786577497784004"
-    },
-    "AvatarDropOffset": [
-      31,
-      29,
-      0.59,
-      31,
-      29,
-      0.59,
-      31,
-      29,
-      0.59
-    ],
-    "AvatarTrialOffset": [],
-    "PlayerCardOffset": [
-      82,
-      -84,
-      0.77
-    ],
-    "AssistOffset": [
-      70,
-      -72,
-      1.1
-    ],
-    "AssistBgOffset": [
-      108,
-      -300,
-      1
-    ],
-    "AvatarSelfShowOffset": [
-      0,
-      -100,
-      5
-    ]
+    }
   },
   "1002": {
     "AvatarID": 1002,
@@ -147,39 +115,7 @@
     "AvatarCutinFrontImgPath": "SpriteOutput/AvatarDrawCard/1002.png",
     "AvatarCutinIntroText": {
       "Hash": "9591651858232036873"
-    },
-    "AvatarDropOffset": [
-      -65,
-      76.1,
-      0.71,
-      -65,
-      76.1,
-      0.71,
-      -65,
-      76.1,
-      0.71
-    ],
-    "AvatarTrialOffset": [],
-    "PlayerCardOffset": [
-      -21,
-      -48,
-      1
-    ],
-    "AssistOffset": [
-      10,
-      -42,
-      1.3
-    ],
-    "AssistBgOffset": [
-      -140,
-      -260,
-      1
-    ],
-    "AvatarSelfShowOffset": [
-      -55,
-      -45,
-      5
-    ]
+    }
   },
   "1003": {
     "AvatarID": 1003,
@@ -238,43 +174,7 @@
     "AvatarCutinFrontImgPath": "SpriteOutput/AvatarDrawCard/1003.png",
     "AvatarCutinIntroText": {
       "Hash": "3146994100761246998"
-    },
-    "AvatarDropOffset": [
-      11.9,
-      178,
-      0.66,
-      11.9,
-      178,
-      0.66,
-      11.9,
-      178,
-      0.66
-    ],
-    "AvatarTrialOffset": [
-      135.4,
-      24,
-      1
-    ],
-    "PlayerCardOffset": [
-      65.3,
-      102.2,
-      1.05
-    ],
-    "AssistOffset": [
-      62,
-      42,
-      1.3
-    ],
-    "AssistBgOffset": [
-      108,
-      12,
-      1
-    ],
-    "AvatarSelfShowOffset": [
-      -16,
-      26,
-      5
-    ]
+    }
   },
   "1004": {
     "AvatarID": 1004,
@@ -333,39 +233,7 @@
     "AvatarCutinFrontImgPath": "SpriteOutput/AvatarDrawCard/1004.png",
     "AvatarCutinIntroText": {
       "Hash": "2522493300009250447"
-    },
-    "AvatarDropOffset": [
-      12,
-      -32,
-      0.61,
-      12,
-      -32,
-      0.61,
-      12,
-      -32,
-      0.61
-    ],
-    "AvatarTrialOffset": [],
-    "PlayerCardOffset": [
-      165.6,
-      -142.3,
-      0.81
-    ],
-    "AssistOffset": [
-      112,
-      -116,
-      1.2
-    ],
-    "AssistBgOffset": [
-      -106,
-      -408,
-      1
-    ],
-    "AvatarSelfShowOffset": [
-      27,
-      -110,
-      4.5
-    ]
+    }
   },
   "1005": {
     "AvatarID": 1005,
@@ -424,35 +292,7 @@
     "AvatarCutinFrontImgPath": "SpriteOutput/AvatarDrawCard/1005.png",
     "AvatarCutinIntroText": {
       "Hash": "5554621838917182947"
-    },
-    "AvatarDropOffset": [
-      1,
-      -50,
-      0.71,
-      1,
-      -50,
-      0.71,
-      1,
-      -50,
-      0.71
-    ],
-    "AvatarTrialOffset": [],
-    "PlayerCardOffset": [
-      130,
-      -155,
-      0.9
-    ],
-    "AssistOffset": [
-      94,
-      -127,
-      1.3
-    ],
-    "AssistBgOffset": [
-      130,
-      -54,
-      1
-    ],
-    "AvatarSelfShowOffset": []
+    }
   },
   "1006": {
     "AvatarID": 1006,
@@ -511,39 +351,7 @@
     "AvatarCutinFrontImgPath": "SpriteOutput/AvatarDrawCard/1006.png",
     "AvatarCutinIntroText": {
       "Hash": "4242231675534793921"
-    },
-    "AvatarDropOffset": [
-      -33,
-      33,
-      0.5,
-      -33,
-      33,
-      0.5,
-      -33,
-      33,
-      0.5
-    ],
-    "AvatarTrialOffset": [
-      35.4,
-      -126,
-      0.8
-    ],
-    "PlayerCardOffset": [
-      96,
-      -20,
-      0.65
-    ],
-    "AssistOffset": [
-      76,
-      -58,
-      1.15
-    ],
-    "AssistBgOffset": [
-      0,
-      0,
-      1
-    ],
-    "AvatarSelfShowOffset": []
+    }
   },
   "1008": {
     "AvatarID": 1008,
@@ -602,39 +410,7 @@
     "AvatarCutinFrontImgPath": "SpriteOutput/AvatarDrawCard/1008.png",
     "AvatarCutinIntroText": {
       "Hash": "667985318027174173"
-    },
-    "AvatarDropOffset": [
-      -36,
-      16,
-      0.62,
-      -36,
-      16,
-      0.62,
-      -36,
-      16,
-      0.62
-    ],
-    "AvatarTrialOffset": [],
-    "PlayerCardOffset": [
-      -75,
-      -33,
-      0.9
-    ],
-    "AssistOffset": [
-      -30,
-      -55,
-      1.5
-    ],
-    "AssistBgOffset": [
-      8,
-      -210,
-      1
-    ],
-    "AvatarSelfShowOffset": [
-      -100,
-      -47,
-      5
-    ]
+    }
   },
   "1009": {
     "AvatarID": 1009,
@@ -693,39 +469,7 @@
     "AvatarCutinFrontImgPath": "SpriteOutput/AvatarDrawCard/1009.png",
     "AvatarCutinIntroText": {
       "Hash": "9429550184220323785"
-    },
-    "AvatarDropOffset": [
-      28,
-      22,
-      0.53,
-      28,
-      22,
-      0.53,
-      28,
-      22,
-      0.53
-    ],
-    "AvatarTrialOffset": [],
-    "PlayerCardOffset": [
-      75,
-      -50,
-      0.79
-    ],
-    "AssistOffset": [
-      26,
-      -94,
-      1.3
-    ],
-    "AssistBgOffset": [
-      98,
-      -358,
-      1
-    ],
-    "AvatarSelfShowOffset": [
-      -15,
-      -70,
-      5
-    ]
+    }
   },
   "1013": {
     "AvatarID": 1013,
@@ -784,39 +528,7 @@
     "AvatarCutinFrontImgPath": "SpriteOutput/AvatarDrawCard/1013.png",
     "AvatarCutinIntroText": {
       "Hash": "6514773557031476769"
-    },
-    "AvatarDropOffset": [
-      21.9,
-      -66,
-      0.6,
-      21.9,
-      -66,
-      0.6,
-      21.9,
-      -66,
-      0.6
-    ],
-    "AvatarTrialOffset": [],
-    "PlayerCardOffset": [
-      75,
-      -120,
-      0.55
-    ],
-    "AssistOffset": [
-      50,
-      -141.5,
-      1
-    ],
-    "AssistBgOffset": [
-      -42,
-      -148,
-      1
-    ],
-    "AvatarSelfShowOffset": [
-      -7,
-      -82,
-      3
-    ]
+    }
   },
   "1101": {
     "AvatarID": 1101,
@@ -875,39 +587,7 @@
     "AvatarCutinFrontImgPath": "SpriteOutput/AvatarDrawCard/1101.png",
     "AvatarCutinIntroText": {
       "Hash": "3718197001771422989"
-    },
-    "AvatarDropOffset": [
-      59,
-      194,
-      0.77,
-      59,
-      194,
-      0.77,
-      59,
-      194,
-      0.77
-    ],
-    "AvatarTrialOffset": [],
-    "PlayerCardOffset": [
-      114.2,
-      -50.8,
-      0.96
-    ],
-    "AssistOffset": [
-      103,
-      -33.5,
-      1.3
-    ],
-    "AssistBgOffset": [
-      32,
-      -184,
-      1
-    ],
-    "AvatarSelfShowOffset": [
-      7,
-      -55.5,
-      5
-    ]
+    }
   },
   "1102": {
     "AvatarID": 1102,
@@ -966,39 +646,7 @@
     "AvatarCutinFrontImgPath": "SpriteOutput/AvatarDrawCard/1102.png",
     "AvatarCutinIntroText": {
       "Hash": "8517836371861335177"
-    },
-    "AvatarDropOffset": [
-      145.5,
-      198.4,
-      0.81,
-      145.5,
-      198.4,
-      0.81,
-      145.5,
-      198.4,
-      0.81
-    ],
-    "AvatarTrialOffset": [],
-    "PlayerCardOffset": [
-      285,
-      243,
-      1
-    ],
-    "AssistOffset": [
-      120,
-      111.5,
-      1.3
-    ],
-    "AssistBgOffset": [
-      128,
-      200,
-      1.2
-    ],
-    "AvatarSelfShowOffset": [
-      65,
-      111,
-      5
-    ]
+    }
   },
   "1103": {
     "AvatarID": 1103,
@@ -1057,39 +705,7 @@
     "AvatarCutinFrontImgPath": "SpriteOutput/AvatarDrawCard/1103.png",
     "AvatarCutinIntroText": {
       "Hash": "16279475033331194841"
-    },
-    "AvatarDropOffset": [
-      -26,
-      33,
-      0.68,
-      -26,
-      33,
-      0.68,
-      -26,
-      33,
-      0.68
-    ],
-    "AvatarTrialOffset": [],
-    "PlayerCardOffset": [
-      37.1,
-      -20.8,
-      0.89
-    ],
-    "AssistOffset": [
-      46,
-      -33,
-      1.35
-    ],
-    "AssistBgOffset": [
-      -60,
-      -48,
-      1
-    ],
-    "AvatarSelfShowOffset": [
-      -34,
-      -36,
-      5
-    ]
+    }
   },
   "1104": {
     "AvatarID": 1104,
@@ -1148,39 +764,7 @@
     "AvatarCutinFrontImgPath": "SpriteOutput/AvatarDrawCard/1104.png",
     "AvatarCutinIntroText": {
       "Hash": "14008162241229604444"
-    },
-    "AvatarDropOffset": [
-      -95,
-      111,
-      0.69,
-      -95,
-      111,
-      0.69,
-      -95,
-      111,
-      0.69
-    ],
-    "AvatarTrialOffset": [],
-    "PlayerCardOffset": [
-      -83,
-      5,
-      1.1
-    ],
-    "AssistOffset": [
-      10,
-      -20,
-      1.3
-    ],
-    "AssistBgOffset": [
-      0,
-      0,
-      1
-    ],
-    "AvatarSelfShowOffset": [
-      -78,
-      -7,
-      5
-    ]
+    }
   },
   "1105": {
     "AvatarID": 1105,
@@ -1239,39 +823,7 @@
     "AvatarCutinFrontImgPath": "SpriteOutput/AvatarDrawCard/1105.png",
     "AvatarCutinIntroText": {
       "Hash": "14858420587261808251"
-    },
-    "AvatarDropOffset": [
-      -11,
-      -35,
-      0.57,
-      -11,
-      -35,
-      0.57,
-      -11,
-      -35,
-      0.57
-    ],
-    "AvatarTrialOffset": [],
-    "PlayerCardOffset": [
-      96,
-      -157,
-      0.67
-    ],
-    "AssistOffset": [
-      75,
-      -196,
-      1.3
-    ],
-    "AssistBgOffset": [
-      -10,
-      -424,
-      1
-    ],
-    "AvatarSelfShowOffset": [
-      -4,
-      -120,
-      4
-    ]
+    }
   },
   "1106": {
     "AvatarID": 1106,
@@ -1330,39 +882,7 @@
     "AvatarCutinFrontImgPath": "SpriteOutput/AvatarDrawCard/1106.png",
     "AvatarCutinIntroText": {
       "Hash": "8273807054445326605"
-    },
-    "AvatarDropOffset": [
-      116,
-      68,
-      0.64,
-      116,
-      68,
-      0.64,
-      116,
-      68,
-      0.64
-    ],
-    "AvatarTrialOffset": [],
-    "PlayerCardOffset": [
-      196.6,
-      -4.6,
-      0.83
-    ],
-    "AssistOffset": [
-      135,
-      -60,
-      1.3
-    ],
-    "AssistBgOffset": [
-      -455,
-      -39,
-      1
-    ],
-    "AvatarSelfShowOffset": [
-      53,
-      -50,
-      5
-    ]
+    }
   },
   "1107": {
     "AvatarID": 1107,
@@ -1421,39 +941,7 @@
     "AvatarCutinFrontImgPath": "SpriteOutput/AvatarDrawCard/1107.png",
     "AvatarCutinIntroText": {
       "Hash": "6482682189086345572"
-    },
-    "AvatarDropOffset": [
-      28,
-      -50,
-      0.65,
-      28,
-      -50,
-      0.65,
-      28,
-      -50,
-      0.65
-    ],
-    "AvatarTrialOffset": [],
-    "PlayerCardOffset": [
-      262.4,
-      -113.6,
-      0.78
-    ],
-    "AssistOffset": [
-      180,
-      -112,
-      1.3
-    ],
-    "AssistBgOffset": [
-      216,
-      -292,
-      1
-    ],
-    "AvatarSelfShowOffset": [
-      92,
-      -108,
-      5
-    ]
+    }
   },
   "1108": {
     "AvatarID": 1108,
@@ -1512,39 +1000,7 @@
     "AvatarCutinFrontImgPath": "SpriteOutput/AvatarDrawCard/1108.png",
     "AvatarCutinIntroText": {
       "Hash": "11052185059466447870"
-    },
-    "AvatarDropOffset": [
-      13,
-      -13,
-      0.57,
-      13,
-      -13,
-      0.57,
-      13,
-      -13,
-      0.57
-    ],
-    "AvatarTrialOffset": [],
-    "PlayerCardOffset": [
-      98,
-      -157,
-      0.8
-    ],
-    "AssistOffset": [
-      70,
-      -102,
-      1.1
-    ],
-    "AssistBgOffset": [
-      308,
-      -260,
-      1
-    ],
-    "AvatarSelfShowOffset": [
-      4,
-      -90,
-      4
-    ]
+    }
   },
   "1109": {
     "AvatarID": 1109,
@@ -1604,39 +1060,7 @@
     "AvatarCutinFrontImgPath": "SpriteOutput/AvatarDrawCard/1109.png",
     "AvatarCutinIntroText": {
       "Hash": "15098666979177020377"
-    },
-    "AvatarDropOffset": [
-      47,
-      60.3,
-      0.68,
-      47,
-      60.3,
-      0.68,
-      47,
-      60.3,
-      0.68
-    ],
-    "AvatarTrialOffset": [],
-    "PlayerCardOffset": [
-      99,
-      114,
-      0.62
-    ],
-    "AssistOffset": [
-      88,
-      18,
-      1
-    ],
-    "AssistBgOffset": [
-      -28,
-      -8,
-      1
-    ],
-    "AvatarSelfShowOffset": [
-      -5,
-      15,
-      4
-    ]
+    }
   },
   "1110": {
     "AvatarID": 1110,
@@ -1695,31 +1119,7 @@
     "AvatarCutinFrontImgPath": "SpriteOutput/AvatarDrawCard/1110.png",
     "AvatarCutinIntroText": {
       "Hash": "1654599571097827237"
-    },
-    "AvatarDropOffset": [
-      -44,
-      42,
-      0.56,
-      -44,
-      42,
-      0.56,
-      -44,
-      42,
-      0.56
-    ],
-    "AvatarTrialOffset": [],
-    "PlayerCardOffset": [],
-    "AssistOffset": [
-      50,
-      -30,
-      1.1
-    ],
-    "AssistBgOffset": [],
-    "AvatarSelfShowOffset": [
-      23.5,
-      -58,
-      4
-    ]
+    }
   },
   "1111": {
     "AvatarID": 1111,
@@ -1776,35 +1176,7 @@
     "WaitingAvatarHeadIconPath": "SpriteOutput/AvatarIconTeam/1111.png",
     "AvatarCutinImgPath": "SpriteOutput/AvatarCutinFigures/1111.png",
     "AvatarCutinBgImgPath": "SpriteOutput/AvatarCutinBg/1111.png",
-    "AvatarCutinFrontImgPath": "SpriteOutput/AvatarDrawCard/1111.png",
-    "AvatarDropOffset": [
-      102,
-      -95,
-      0.7,
-      102,
-      -95,
-      0.7,
-      102,
-      -95,
-      0.7
-    ],
-    "AvatarTrialOffset": [],
-    "PlayerCardOffset": [],
-    "AssistOffset": [
-      94,
-      -100,
-      1.1
-    ],
-    "AssistBgOffset": [
-      2,
-      -200,
-      1
-    ],
-    "AvatarSelfShowOffset": [
-      1.6,
-      -115,
-      4
-    ]
+    "AvatarCutinFrontImgPath": "SpriteOutput/AvatarDrawCard/1111.png"
   },
   "1112": {
     "AvatarID": 1112,
@@ -1860,27 +1232,7 @@
     "WaitingAvatarHeadIconPath": "SpriteOutput/AvatarIconTeam/1112.png",
     "AvatarCutinImgPath": "SpriteOutput/AvatarCutinFigures/1112.png",
     "AvatarCutinBgImgPath": "SpriteOutput/AvatarCutinBg/1112.png",
-    "AvatarCutinFrontImgPath": "SpriteOutput/AvatarDrawCard/1112.png",
-    "AvatarDropOffset": [
-      -1,
-      -63,
-      0.55,
-      -1,
-      -63,
-      0.55,
-      -1,
-      -63,
-      0.55
-    ],
-    "AvatarTrialOffset": [],
-    "PlayerCardOffset": [],
-    "AssistOffset": [
-      1,
-      -145,
-      1.1
-    ],
-    "AssistBgOffset": [],
-    "AvatarSelfShowOffset": []
+    "AvatarCutinFrontImgPath": "SpriteOutput/AvatarDrawCard/1112.png"
   },
   "1201": {
     "AvatarID": 1201,
@@ -1940,31 +1292,7 @@
     "AvatarCutinFrontImgPath": "SpriteOutput/AvatarDrawCard/1201.png",
     "AvatarCutinIntroText": {
       "Hash": "7083986278467156360"
-    },
-    "AvatarDropOffset": [
-      48,
-      15,
-      0.58,
-      48,
-      15,
-      0.58,
-      48,
-      15,
-      0.58
-    ],
-    "AvatarTrialOffset": [],
-    "PlayerCardOffset": [],
-    "AssistOffset": [
-      90,
-      -90,
-      1
-    ],
-    "AssistBgOffset": [
-      -34,
-      -270,
-      1
-    ],
-    "AvatarSelfShowOffset": []
+    }
   },
   "1202": {
     "AvatarID": 1202,
@@ -2023,35 +1351,7 @@
     "AvatarCutinFrontImgPath": "SpriteOutput/AvatarDrawCard/1202.png",
     "AvatarCutinIntroText": {
       "Hash": "1238610764730628028"
-    },
-    "AvatarDropOffset": [
-      -19,
-      -32,
-      0.58,
-      -19,
-      -32,
-      0.58,
-      -19,
-      -32,
-      0.58
-    ],
-    "AvatarTrialOffset": [],
-    "PlayerCardOffset": [],
-    "AssistOffset": [
-      54,
-      -164,
-      1.2
-    ],
-    "AssistBgOffset": [
-      -34,
-      -86,
-      1
-    ],
-    "AvatarSelfShowOffset": [
-      1.5,
-      -60,
-      4
-    ]
+    }
   },
   "1203": {
     "AvatarID": 1203,
@@ -2110,35 +1410,7 @@
     "AvatarCutinFrontImgPath": "SpriteOutput/AvatarDrawCard/1203.png",
     "AvatarCutinIntroText": {
       "Hash": "6908010995833806476"
-    },
-    "AvatarDropOffset": [
-      10.4,
-      -36.6,
-      0.63,
-      10.4,
-      -36.6,
-      0.63,
-      10.4,
-      -36.6,
-      0.63
-    ],
-    "AvatarTrialOffset": [],
-    "PlayerCardOffset": [
-      77.1,
-      -163,
-      0.67
-    ],
-    "AssistOffset": [
-      64,
-      -174,
-      1.15
-    ],
-    "AssistBgOffset": [
-      -10,
-      -426,
-      1.1
-    ],
-    "AvatarSelfShowOffset": []
+    }
   },
   "1204": {
     "AvatarID": 1204,
@@ -2197,39 +1469,7 @@
     "AvatarCutinFrontImgPath": "SpriteOutput/AvatarDrawCard/1204.png",
     "AvatarCutinIntroText": {
       "Hash": "6569021980189190564"
-    },
-    "AvatarDropOffset": [
-      21,
-      71,
-      0.68,
-      21,
-      71,
-      0.68,
-      21,
-      71,
-      0.68
-    ],
-    "AvatarTrialOffset": [],
-    "PlayerCardOffset": [
-      98,
-      -71.7,
-      0.78
-    ],
-    "AssistOffset": [
-      63.8,
-      -100,
-      1.2
-    ],
-    "AssistBgOffset": [
-      -8,
-      -200,
-      1
-    ],
-    "AvatarSelfShowOffset": [
-      1.5,
-      -60,
-      5
-    ]
+    }
   },
   "1205": {
     "AvatarID": 1205,
@@ -2289,35 +1529,7 @@
     "AvatarCutinFrontImgPath": "SpriteOutput/AvatarDrawCard/1205.png",
     "AvatarCutinIntroText": {
       "Hash": "10397965642424132492"
-    },
-    "AvatarDropOffset": [
-      0,
-      -91,
-      0.52,
-      0,
-      -91,
-      0.52,
-      0,
-      -91,
-      0.52
-    ],
-    "AvatarTrialOffset": [],
-    "PlayerCardOffset": [
-      75,
-      -379,
-      0.87
-    ],
-    "AssistOffset": [
-      63.8,
-      -242,
-      1.2
-    ],
-    "AssistBgOffset": [
-      -124,
-      -224,
-      1
-    ],
-    "AvatarSelfShowOffset": []
+    }
   },
   "1206": {
     "AvatarID": 1206,
@@ -2376,31 +1588,7 @@
     "AvatarCutinFrontImgPath": "SpriteOutput/AvatarDrawCard/1206.png",
     "AvatarCutinIntroText": {
       "Hash": "3669475434585382350"
-    },
-    "AvatarDropOffset": [
-      0,
-      40,
-      0.67,
-      0,
-      40,
-      0.67,
-      0,
-      40,
-      0.67
-    ],
-    "AvatarTrialOffset": [],
-    "PlayerCardOffset": [
-      93,
-      -54,
-      0.87
-    ],
-    "AssistOffset": [
-      78,
-      -64,
-      1.3
-    ],
-    "AssistBgOffset": [],
-    "AvatarSelfShowOffset": []
+    }
   },
   "1207": {
     "AvatarID": 1207,
@@ -2459,35 +1647,7 @@
     "AvatarCutinFrontImgPath": "SpriteOutput/AvatarDrawCard/1207.png",
     "AvatarCutinIntroText": {
       "Hash": "1646069451416275783"
-    },
-    "AvatarDropOffset": [
-      87.7,
-      34.8,
-      0.59,
-      87.7,
-      34.8,
-      0.59,
-      87.7,
-      34.8,
-      0.59
-    ],
-    "AvatarTrialOffset": [],
-    "PlayerCardOffset": [],
-    "AssistOffset": [
-      33,
-      -77,
-      1.1
-    ],
-    "AssistBgOffset": [
-      -142,
-      -244,
-      1
-    ],
-    "AvatarSelfShowOffset": [
-      -14.6,
-      -100,
-      4.5
-    ]
+    }
   },
   "1208": {
     "AvatarID": 1208,
@@ -2546,31 +1706,7 @@
     "AvatarCutinFrontImgPath": "SpriteOutput/AvatarDrawCard/1208.png",
     "AvatarCutinIntroText": {
       "Hash": "4763544452084176885"
-    },
-    "AvatarDropOffset": [
-      74,
-      -15.8,
-      0.67,
-      74,
-      -15.8,
-      0.67,
-      74,
-      -15.8,
-      0.67
-    ],
-    "AvatarTrialOffset": [],
-    "PlayerCardOffset": [],
-    "AssistOffset": [
-      60,
-      -105,
-      1.3
-    ],
-    "AssistBgOffset": [],
-    "AvatarSelfShowOffset": [
-      -44,
-      -11,
-      2.5
-    ]
+    }
   },
   "1209": {
     "AvatarID": 1209,
@@ -2626,27 +1762,7 @@
     "WaitingAvatarHeadIconPath": "SpriteOutput/AvatarIconTeam/1209.png",
     "AvatarCutinImgPath": "SpriteOutput/AvatarCutinFigures/1209.png",
     "AvatarCutinBgImgPath": "SpriteOutput/AvatarCutinBg/1209.png",
-    "AvatarCutinFrontImgPath": "SpriteOutput/AvatarDrawCard/1209.png",
-    "AvatarDropOffset": [
-      -14,
-      -15,
-      0.58,
-      -14,
-      -15,
-      0.58,
-      -14,
-      -15,
-      0.58
-    ],
-    "AvatarTrialOffset": [],
-    "PlayerCardOffset": [],
-    "AssistOffset": [
-      32,
-      -126,
-      1.2
-    ],
-    "AssistBgOffset": [],
-    "AvatarSelfShowOffset": []
+    "AvatarCutinFrontImgPath": "SpriteOutput/AvatarDrawCard/1209.png"
   },
   "1210": {
     "AvatarID": 1210,
@@ -2702,35 +1818,7 @@
     "WaitingAvatarHeadIconPath": "SpriteOutput/AvatarIconTeam/1210.png",
     "AvatarCutinImgPath": "SpriteOutput/AvatarCutinFigures/1210.png",
     "AvatarCutinBgImgPath": "SpriteOutput/AvatarCutinBg/1210.png",
-    "AvatarCutinFrontImgPath": "SpriteOutput/AvatarDrawCard/1210.png",
-    "AvatarDropOffset": [
-      43,
-      -28,
-      0.72,
-      43,
-      -28,
-      0.72,
-      43,
-      -28,
-      0.72
-    ],
-    "AvatarTrialOffset": [],
-    "PlayerCardOffset": [],
-    "AssistOffset": [
-      74,
-      -50,
-      1.1
-    ],
-    "AssistBgOffset": [
-      -50,
-      330,
-      1
-    ],
-    "AvatarSelfShowOffset": [
-      -15.5,
-      -64,
-      5
-    ]
+    "AvatarCutinFrontImgPath": "SpriteOutput/AvatarDrawCard/1210.png"
   },
   "1211": {
     "AvatarID": 1211,
@@ -2786,35 +1874,7 @@
     "WaitingAvatarHeadIconPath": "SpriteOutput/AvatarIconTeam/1211.png",
     "AvatarCutinImgPath": "SpriteOutput/AvatarCutinFigures/1211.png",
     "AvatarCutinBgImgPath": "SpriteOutput/AvatarCutinBg/1211.png",
-    "AvatarCutinFrontImgPath": "SpriteOutput/AvatarDrawCard/1211.png",
-    "AvatarDropOffset": [
-      25,
-      -30,
-      0.55,
-      25,
-      -30,
-      0.55,
-      25,
-      -30,
-      0.55
-    ],
-    "AvatarTrialOffset": [],
-    "PlayerCardOffset": [],
-    "AssistOffset": [
-      42,
-      -38,
-      0.8
-    ],
-    "AssistBgOffset": [
-      -50,
-      330,
-      1
-    ],
-    "AvatarSelfShowOffset": [
-      -10,
-      -77,
-      5
-    ]
+    "AvatarCutinFrontImgPath": "SpriteOutput/AvatarDrawCard/1211.png"
   },
   "1212": {
     "AvatarID": 1212,
@@ -2874,39 +1934,7 @@
     "AvatarCutinFrontImgPath": "SpriteOutput/AvatarDrawCard/1212.png",
     "AvatarCutinIntroText": {
       "Hash": "135116569269496186"
-    },
-    "AvatarDropOffset": [
-      13,
-      -50,
-      0.57,
-      13,
-      -50,
-      0.57,
-      13,
-      -50,
-      0.57
-    ],
-    "AvatarTrialOffset": [],
-    "PlayerCardOffset": [
-      75,
-      -120,
-      0.55
-    ],
-    "AssistOffset": [
-      46,
-      -136,
-      1.1
-    ],
-    "AssistBgOffset": [
-      -98,
-      -60,
-      1
-    ],
-    "AvatarSelfShowOffset": [
-      -28,
-      4,
-      5
-    ]
+    }
   },
   "1213": {
     "AvatarID": 1213,
@@ -2969,39 +1997,7 @@
     "AvatarCutinFrontImgPath": "SpriteOutput/AvatarDrawCard/1213.png",
     "AvatarCutinIntroText": {
       "Hash": "3459129014667441219"
-    },
-    "AvatarDropOffset": [
-      -35.8,
-      -74.6,
-      0.8,
-      -35.8,
-      -74.6,
-      0.8,
-      -35.8,
-      -74.6,
-      0.8
-    ],
-    "AvatarTrialOffset": [],
-    "PlayerCardOffset": [
-      82,
-      -84,
-      0.77
-    ],
-    "AssistOffset": [
-      12,
-      -115,
-      1.3
-    ],
-    "AssistBgOffset": [
-      -152,
-      -44,
-      1
-    ],
-    "AvatarSelfShowOffset": [
-      -60,
-      4,
-      5
-    ]
+    }
   },
   "1214": {
     "AvatarID": 1214,
@@ -3060,27 +2056,7 @@
     "AvatarCutinFrontImgPath": "SpriteOutput/AvatarDrawCard/1214.png",
     "AvatarCutinIntroText": {
       "Hash": "2934404416082589795"
-    },
-    "AvatarDropOffset": [
-      29,
-      -58,
-      0.58,
-      29,
-      -58,
-      0.58,
-      29,
-      -58,
-      0.58
-    ],
-    "AvatarTrialOffset": [],
-    "PlayerCardOffset": [],
-    "AssistOffset": [
-      43,
-      -142,
-      1.1
-    ],
-    "AssistBgOffset": [],
-    "AvatarSelfShowOffset": []
+    }
   },
   "1215": {
     "AvatarID": 1215,
@@ -3139,31 +2115,7 @@
     "AvatarCutinFrontImgPath": "SpriteOutput/AvatarDrawCard/1215.png",
     "AvatarCutinIntroText": {
       "Hash": "13147069237085226124"
-    },
-    "AvatarDropOffset": [
-      29.3,
-      11.9,
-      0.66,
-      29.3,
-      11.9,
-      0.66,
-      29.3,
-      11.9,
-      0.66
-    ],
-    "AvatarTrialOffset": [],
-    "PlayerCardOffset": [
-      37.1,
-      -20.8,
-      0.89
-    ],
-    "AssistOffset": [
-      40,
-      -60,
-      1
-    ],
-    "AssistBgOffset": [],
-    "AvatarSelfShowOffset": []
+    }
   },
   "1217": {
     "AvatarID": 1217,
@@ -3222,27 +2174,7 @@
     "AvatarCutinFrontImgPath": "SpriteOutput/AvatarDrawCard/1217.png",
     "AvatarCutinIntroText": {
       "Hash": "2151406318153906395"
-    },
-    "AvatarDropOffset": [
-      29.3,
-      11.9,
-      0.66,
-      29.3,
-      11.9,
-      0.66,
-      29.3,
-      11.9,
-      0.66
-    ],
-    "AvatarTrialOffset": [],
-    "PlayerCardOffset": [],
-    "AssistOffset": [
-      40,
-      -70,
-      1.2
-    ],
-    "AssistBgOffset": [],
-    "AvatarSelfShowOffset": []
+    }
   },
   "1218": {
     "AvatarID": 1218,
@@ -3301,23 +2233,7 @@
     "AvatarCutinFrontImgPath": "SpriteOutput/AvatarDrawCard/1218.png",
     "AvatarCutinIntroText": {
       "Hash": "3244008229634886780"
-    },
-    "AvatarDropOffset": [
-      1,
-      -6,
-      0.64,
-      1,
-      -6,
-      0.64,
-      1,
-      -6,
-      0.64
-    ],
-    "AvatarTrialOffset": [],
-    "PlayerCardOffset": [],
-    "AssistOffset": [],
-    "AssistBgOffset": [],
-    "AvatarSelfShowOffset": []
+    }
   },
   "1220": {
     "AvatarID": 1220,
@@ -3379,35 +2295,7 @@
     "AvatarCutinFrontImgPath": "SpriteOutput/AvatarDrawCard/1220.png",
     "AvatarCutinIntroText": {
       "Hash": "8294181126825002036"
-    },
-    "AvatarDropOffset": [
-      54,
-      45,
-      0.63,
-      54,
-      45,
-      0.63,
-      54,
-      45,
-      0.63
-    ],
-    "AvatarTrialOffset": [],
-    "PlayerCardOffset": [],
-    "AssistOffset": [
-      33,
-      -77,
-      1.1
-    ],
-    "AssistBgOffset": [
-      -142,
-      -244,
-      1
-    ],
-    "AvatarSelfShowOffset": [
-      -14.6,
-      -100,
-      4.5
-    ]
+    }
   },
   "1221": {
     "AvatarID": 1221,
@@ -3463,23 +2351,7 @@
     "WaitingAvatarHeadIconPath": "SpriteOutput/AvatarIconTeam/1221.png",
     "AvatarCutinImgPath": "SpriteOutput/AvatarCutinFigures/1221.png",
     "AvatarCutinBgImgPath": "SpriteOutput/AvatarCutinBg/1221.png",
-    "AvatarCutinFrontImgPath": "SpriteOutput/AvatarDrawCard/1221.png",
-    "AvatarDropOffset": [
-      -44,
-      76.1,
-      0.64,
-      -44,
-      76.1,
-      0.64,
-      -44,
-      76.1,
-      0.64
-    ],
-    "AvatarTrialOffset": [],
-    "PlayerCardOffset": [],
-    "AssistOffset": [],
-    "AssistBgOffset": [],
-    "AvatarSelfShowOffset": []
+    "AvatarCutinFrontImgPath": "SpriteOutput/AvatarDrawCard/1221.png"
   },
   "1222": {
     "AvatarID": 1222,
@@ -3538,23 +2410,7 @@
     "AvatarCutinFrontImgPath": "SpriteOutput/AvatarDrawCard/1222.png",
     "AvatarCutinIntroText": {
       "Hash": "13795433100514047426"
-    },
-    "AvatarDropOffset": [
-      -32.1,
-      24,
-      0.64,
-      -32.1,
-      24,
-      0.64,
-      -32.1,
-      24,
-      0.64
-    ],
-    "AvatarTrialOffset": [],
-    "PlayerCardOffset": [],
-    "AssistOffset": [],
-    "AssistBgOffset": [],
-    "AvatarSelfShowOffset": []
+    }
   },
   "1223": {
     "AvatarID": 1223,
@@ -3610,23 +2466,7 @@
     "WaitingAvatarHeadIconPath": "SpriteOutput/AvatarIconTeam/1223.png",
     "AvatarCutinImgPath": "SpriteOutput/AvatarCutinFigures/1223.png",
     "AvatarCutinBgImgPath": "SpriteOutput/AvatarCutinBg/1223.png",
-    "AvatarCutinFrontImgPath": "SpriteOutput/AvatarDrawCard/1223.png",
-    "AvatarDropOffset": [
-      24.8,
-      75.5,
-      0.64,
-      24.8,
-      75.5,
-      0.64,
-      24.8,
-      75.5,
-      0.64
-    ],
-    "AvatarTrialOffset": [],
-    "PlayerCardOffset": [],
-    "AssistOffset": [],
-    "AssistBgOffset": [],
-    "AvatarSelfShowOffset": []
+    "AvatarCutinFrontImgPath": "SpriteOutput/AvatarDrawCard/1223.png"
   },
   "1224": {
     "AvatarID": 1224,
@@ -3683,39 +2523,7 @@
     "WaitingAvatarHeadIconPath": "SpriteOutput/AvatarIconTeam/1224.png",
     "AvatarCutinImgPath": "SpriteOutput/AvatarCutinFigures/1224.png",
     "AvatarCutinBgImgPath": "SpriteOutput/AvatarCutinBg/1224.png",
-    "AvatarCutinFrontImgPath": "SpriteOutput/AvatarDrawCard/1224.png",
-    "AvatarDropOffset": [
-      31,
-      29,
-      0.59,
-      31,
-      29,
-      0.59,
-      31,
-      29,
-      0.59
-    ],
-    "AvatarTrialOffset": [],
-    "PlayerCardOffset": [
-      82,
-      -84,
-      0.77
-    ],
-    "AssistOffset": [
-      70,
-      -72,
-      1.1
-    ],
-    "AssistBgOffset": [
-      108,
-      -300,
-      1
-    ],
-    "AvatarSelfShowOffset": [
-      0,
-      -100,
-      5
-    ]
+    "AvatarCutinFrontImgPath": "SpriteOutput/AvatarDrawCard/1224.png"
   },
   "1225": {
     "AvatarID": 1225,
@@ -3772,35 +2580,7 @@
     "WaitingAvatarHeadIconPath": "SpriteOutput/AvatarIconTeam/1225.png",
     "AvatarCutinImgPath": "SpriteOutput/AvatarCutinFigures/1225.png",
     "AvatarCutinBgImgPath": "SpriteOutput/AvatarCutinBg/1225.png",
-    "AvatarCutinFrontImgPath": "SpriteOutput/AvatarDrawCard/1225.png",
-    "AvatarDropOffset": [
-      115,
-      97,
-      0.64,
-      115,
-      97,
-      0.64,
-      115,
-      97,
-      0.64
-    ],
-    "AvatarTrialOffset": [],
-    "PlayerCardOffset": [],
-    "AssistOffset": [
-      54,
-      -164,
-      1.2
-    ],
-    "AssistBgOffset": [
-      -34,
-      -86,
-      1
-    ],
-    "AvatarSelfShowOffset": [
-      1.5,
-      -60,
-      4
-    ]
+    "AvatarCutinFrontImgPath": "SpriteOutput/AvatarDrawCard/1225.png"
   },
   "1301": {
     "AvatarID": 1301,
@@ -3857,23 +2637,7 @@
     "WaitingAvatarHeadIconPath": "SpriteOutput/AvatarIconTeam/1301.png",
     "AvatarCutinImgPath": "SpriteOutput/AvatarCutinFigures/1301.png",
     "AvatarCutinBgImgPath": "SpriteOutput/AvatarCutinBg/1301.png",
-    "AvatarCutinFrontImgPath": "SpriteOutput/AvatarDrawCard/1301.png",
-    "AvatarDropOffset": [
-      -38,
-      -6,
-      0.455,
-      -38,
-      -6,
-      0.455,
-      -38,
-      -6,
-      0.455
-    ],
-    "AvatarTrialOffset": [],
-    "PlayerCardOffset": [],
-    "AssistOffset": [],
-    "AssistBgOffset": [],
-    "AvatarSelfShowOffset": []
+    "AvatarCutinFrontImgPath": "SpriteOutput/AvatarDrawCard/1301.png"
   },
   "1302": {
     "AvatarID": 1302,
@@ -3933,27 +2697,7 @@
     "AvatarCutinFrontImgPath": "SpriteOutput/AvatarDrawCard/1302.png",
     "AvatarCutinIntroText": {
       "Hash": "5532429784373709809"
-    },
-    "AvatarDropOffset": [
-      205.4,
-      -1.5,
-      0.74,
-      205.4,
-      -1.5,
-      0.74,
-      205.4,
-      -1.5,
-      0.74
-    ],
-    "AvatarTrialOffset": [],
-    "PlayerCardOffset": [],
-    "AssistOffset": [
-      130,
-      -125,
-      1.3
-    ],
-    "AssistBgOffset": [],
-    "AvatarSelfShowOffset": []
+    }
   },
   "1303": {
     "AvatarID": 1303,
@@ -4012,27 +2756,7 @@
     "AvatarCutinFrontImgPath": "SpriteOutput/AvatarDrawCard/1303.png",
     "AvatarCutinIntroText": {
       "Hash": "11229444136574920679"
-    },
-    "AvatarDropOffset": [
-      -6.1,
-      23,
-      0.55,
-      -6.1,
-      23,
-      0.55,
-      -6.1,
-      23,
-      0.55
-    ],
-    "AvatarTrialOffset": [],
-    "PlayerCardOffset": [],
-    "AssistOffset": [
-      130,
-      -165,
-      1.1
-    ],
-    "AssistBgOffset": [],
-    "AvatarSelfShowOffset": []
+    }
   },
   "1304": {
     "AvatarID": 1304,
@@ -4088,23 +2812,7 @@
     "WaitingAvatarHeadIconPath": "SpriteOutput/AvatarIconTeam/1304.png",
     "AvatarCutinImgPath": "SpriteOutput/AvatarCutinFigures/1304.png",
     "AvatarCutinBgImgPath": "SpriteOutput/AvatarCutinBg/1304.png",
-    "AvatarCutinFrontImgPath": "SpriteOutput/AvatarDrawCard/1304.png",
-    "AvatarDropOffset": [
-      -32.1,
-      38,
-      0.61,
-      -32.1,
-      38,
-      0.61,
-      -32.1,
-      38,
-      0.61
-    ],
-    "AvatarTrialOffset": [],
-    "PlayerCardOffset": [],
-    "AssistOffset": [],
-    "AssistBgOffset": [],
-    "AvatarSelfShowOffset": []
+    "AvatarCutinFrontImgPath": "SpriteOutput/AvatarDrawCard/1304.png"
   },
   "1305": {
     "AvatarID": 1305,
@@ -4163,39 +2871,7 @@
     "AvatarCutinFrontImgPath": "SpriteOutput/AvatarDrawCard/1305.png",
     "AvatarCutinIntroText": {
       "Hash": "5561121916663663082"
-    },
-    "AvatarDropOffset": [
-      24,
-      -210,
-      0.84,
-      24,
-      -210,
-      0.84,
-      24,
-      -210,
-      0.84
-    ],
-    "AvatarTrialOffset": [],
-    "PlayerCardOffset": [
-      165.6,
-      -142.3,
-      0.81
-    ],
-    "AssistOffset": [
-      91,
-      -220,
-      1.5
-    ],
-    "AssistBgOffset": [
-      -106,
-      -408,
-      1
-    ],
-    "AvatarSelfShowOffset": [
-      27,
-      -110,
-      4.5
-    ]
+    }
   },
   "1306": {
     "AvatarID": 1306,
@@ -4251,23 +2927,7 @@
     "WaitingAvatarHeadIconPath": "SpriteOutput/AvatarIconTeam/1306.png",
     "AvatarCutinImgPath": "SpriteOutput/AvatarCutinFigures/1306.png",
     "AvatarCutinBgImgPath": "SpriteOutput/AvatarCutinBg/1306.png",
-    "AvatarCutinFrontImgPath": "SpriteOutput/AvatarDrawCard/1306.png",
-    "AvatarDropOffset": [
-      12,
-      51,
-      0.54,
-      12,
-      51,
-      0.54,
-      12,
-      51,
-      0.54
-    ],
-    "AvatarTrialOffset": [],
-    "PlayerCardOffset": [],
-    "AssistOffset": [],
-    "AssistBgOffset": [],
-    "AvatarSelfShowOffset": []
+    "AvatarCutinFrontImgPath": "SpriteOutput/AvatarDrawCard/1306.png"
   },
   "1307": {
     "AvatarID": 1307,
@@ -4326,23 +2986,7 @@
     "AvatarCutinFrontImgPath": "SpriteOutput/AvatarDrawCard/1307.png",
     "AvatarCutinIntroText": {
       "Hash": "12554328238969819286"
-    },
-    "AvatarDropOffset": [
-      -4,
-      -55,
-      0.69,
-      -4,
-      -55,
-      0.69,
-      -4,
-      -55,
-      0.69
-    ],
-    "AvatarTrialOffset": [],
-    "PlayerCardOffset": [],
-    "AssistOffset": [],
-    "AssistBgOffset": [],
-    "AvatarSelfShowOffset": []
+    }
   },
   "1308": {
     "AvatarID": 1308,
@@ -4405,23 +3049,7 @@
     "AvatarCutinFrontImgPath": "SpriteOutput/AvatarDrawCard/1308.png",
     "AvatarCutinIntroText": {
       "Hash": "17057928712995074999"
-    },
-    "AvatarDropOffset": [
-      9,
-      -24,
-      0.56,
-      9,
-      -24,
-      0.56,
-      9,
-      -24,
-      0.56
-    ],
-    "AvatarTrialOffset": [],
-    "PlayerCardOffset": [],
-    "AssistOffset": [],
-    "AssistBgOffset": [],
-    "AvatarSelfShowOffset": []
+    }
   },
   "1309": {
     "AvatarID": 1309,
@@ -4480,39 +3108,7 @@
     "AvatarCutinFrontImgPath": "SpriteOutput/AvatarDrawCard/1309.png",
     "AvatarCutinIntroText": {
       "Hash": "3647444301907528652"
-    },
-    "AvatarDropOffset": [
-      -4,
-      -64,
-      0.62,
-      -4,
-      -64,
-      0.62,
-      -4,
-      -64,
-      0.62
-    ],
-    "AvatarTrialOffset": [],
-    "PlayerCardOffset": [
-      82,
-      -84,
-      0.77
-    ],
-    "AssistOffset": [
-      70,
-      -72,
-      1.1
-    ],
-    "AssistBgOffset": [
-      108,
-      -300,
-      1
-    ],
-    "AvatarSelfShowOffset": [
-      0,
-      -100,
-      5
-    ]
+    }
   },
   "1310": {
     "AvatarID": 1310,
@@ -4570,23 +3166,7 @@
     "WaitingAvatarHeadIconPath": "SpriteOutput/AvatarIconTeam/1310.png",
     "AvatarCutinImgPath": "SpriteOutput/AvatarCutinFigures/1310.png",
     "AvatarCutinBgImgPath": "SpriteOutput/AvatarCutinBg/1310.png",
-    "AvatarCutinFrontImgPath": "SpriteOutput/AvatarDrawCard/1310.png",
-    "AvatarDropOffset": [
-      54,
-      45,
-      0.63,
-      54,
-      45,
-      0.63,
-      54,
-      45,
-      0.63
-    ],
-    "AvatarTrialOffset": [],
-    "PlayerCardOffset": [],
-    "AssistOffset": [],
-    "AssistBgOffset": [],
-    "AvatarSelfShowOffset": []
+    "AvatarCutinFrontImgPath": "SpriteOutput/AvatarDrawCard/1310.png"
   },
   "1312": {
     "AvatarID": 1312,
@@ -4642,23 +3222,7 @@
     "WaitingAvatarHeadIconPath": "SpriteOutput/AvatarIconTeam/1312.png",
     "AvatarCutinImgPath": "SpriteOutput/AvatarCutinFigures/1312.png",
     "AvatarCutinBgImgPath": "SpriteOutput/AvatarCutinBg/1312.png",
-    "AvatarCutinFrontImgPath": "SpriteOutput/AvatarDrawCard/1312.png",
-    "AvatarDropOffset": [
-      -34,
-      98,
-      0.57,
-      -34,
-      98,
-      0.57,
-      -34,
-      98,
-      0.57
-    ],
-    "AvatarTrialOffset": [],
-    "PlayerCardOffset": [],
-    "AssistOffset": [],
-    "AssistBgOffset": [],
-    "AvatarSelfShowOffset": []
+    "AvatarCutinFrontImgPath": "SpriteOutput/AvatarDrawCard/1312.png"
   },
   "1313": {
     "AvatarID": 1313,
@@ -4717,39 +3281,7 @@
     "AvatarCutinFrontImgPath": "SpriteOutput/AvatarDrawCard/1313.png",
     "AvatarCutinIntroText": {
       "Hash": "1308808829509749123"
-    },
-    "AvatarDropOffset": [
-      5,
-      -95,
-      0.64,
-      5,
-      -95,
-      0.64,
-      5,
-      -95,
-      0.64
-    ],
-    "AvatarTrialOffset": [],
-    "PlayerCardOffset": [
-      -21,
-      -48,
-      1
-    ],
-    "AssistOffset": [
-      10,
-      -42,
-      1.3
-    ],
-    "AssistBgOffset": [
-      -140,
-      -260,
-      1
-    ],
-    "AvatarSelfShowOffset": [
-      -55,
-      -45,
-      5
-    ]
+    }
   },
   "1314": {
     "AvatarID": 1314,
@@ -4805,23 +3337,7 @@
     "WaitingAvatarHeadIconPath": "SpriteOutput/AvatarIconTeam/1314.png",
     "AvatarCutinImgPath": "SpriteOutput/AvatarCutinFigures/1314.png",
     "AvatarCutinBgImgPath": "SpriteOutput/AvatarCutinBg/1314.png",
-    "AvatarCutinFrontImgPath": "SpriteOutput/AvatarDrawCard/1314.png",
-    "AvatarDropOffset": [
-      5,
-      -66,
-      0.64,
-      5,
-      -66,
-      0.64,
-      5,
-      -66,
-      0.64
-    ],
-    "AvatarTrialOffset": [],
-    "PlayerCardOffset": [],
-    "AssistOffset": [],
-    "AssistBgOffset": [],
-    "AvatarSelfShowOffset": []
+    "AvatarCutinFrontImgPath": "SpriteOutput/AvatarDrawCard/1314.png"
   },
   "1315": {
     "AvatarID": 1315,
@@ -4881,39 +3397,7 @@
     "AvatarCutinFrontImgPath": "SpriteOutput/AvatarDrawCard/1315.png",
     "AvatarCutinIntroText": {
       "Hash": "5686387458776346610"
-    },
-    "AvatarDropOffset": [
-      10,
-      -39,
-      0.65,
-      10,
-      -39,
-      0.65,
-      10,
-      -39,
-      0.65
-    ],
-    "AvatarTrialOffset": [],
-    "PlayerCardOffset": [
-      98,
-      -157,
-      0.8
-    ],
-    "AssistOffset": [
-      70,
-      -102,
-      1.1
-    ],
-    "AssistBgOffset": [
-      308,
-      -260,
-      1
-    ],
-    "AvatarSelfShowOffset": [
-      4,
-      -90,
-      4
-    ]
+    }
   },
   "1317": {
     "AvatarID": 1317,
@@ -4976,39 +3460,7 @@
     "AvatarCutinFrontImgPath": "SpriteOutput/AvatarDrawCard/1317.png",
     "AvatarCutinIntroText": {
       "Hash": "3489472940753852915"
-    },
-    "AvatarDropOffset": [
-      13,
-      111,
-      0.63,
-      13,
-      111,
-      0.63,
-      13,
-      111,
-      0.63
-    ],
-    "AvatarTrialOffset": [],
-    "PlayerCardOffset": [
-      98,
-      -157,
-      0.8
-    ],
-    "AssistOffset": [
-      70,
-      -102,
-      1.1
-    ],
-    "AssistBgOffset": [
-      308,
-      -260,
-      1
-    ],
-    "AvatarSelfShowOffset": [
-      4,
-      -90,
-      4
-    ]
+    }
   },
   "1321": {
     "AvatarID": 1321,
@@ -5064,23 +3516,7 @@
     "WaitingAvatarHeadIconPath": "SpriteOutput/AvatarIconTeam/1321.png",
     "AvatarCutinImgPath": "SpriteOutput/AvatarCutinFigures/1321.png",
     "AvatarCutinBgImgPath": "SpriteOutput/AvatarCutinBg/1321.png",
-    "AvatarCutinFrontImgPath": "SpriteOutput/AvatarDrawCard/1321.png",
-    "AvatarDropOffset": [
-      -12.7,
-      -20.74,
-      0.63,
-      -12.7,
-      -20.74,
-      0.63,
-      -12.7,
-      -20.74,
-      0.63
-    ],
-    "AvatarTrialOffset": [],
-    "PlayerCardOffset": [],
-    "AssistOffset": [],
-    "AssistBgOffset": [],
-    "AvatarSelfShowOffset": []
+    "AvatarCutinFrontImgPath": "SpriteOutput/AvatarDrawCard/1321.png"
   },
   "1401": {
     "AvatarID": 1401,
@@ -5140,39 +3576,7 @@
     "AvatarCutinFrontImgPath": "SpriteOutput/AvatarDrawCard/1401.png",
     "AvatarCutinIntroText": {
       "Hash": "1991735669500091676"
-    },
-    "AvatarDropOffset": [
-      48,
-      60,
-      0.64,
-      48,
-      60,
-      0.64,
-      48,
-      60,
-      0.64
-    ],
-    "AvatarTrialOffset": [],
-    "PlayerCardOffset": [
-      75,
-      -120,
-      0.55
-    ],
-    "AssistOffset": [
-      50,
-      -141.5,
-      1
-    ],
-    "AssistBgOffset": [
-      -42,
-      -148,
-      1
-    ],
-    "AvatarSelfShowOffset": [
-      -7,
-      -82,
-      3
-    ]
+    }
   },
   "1402": {
     "AvatarID": 1402,
@@ -5230,23 +3634,7 @@
     "WaitingAvatarHeadIconPath": "SpriteOutput/AvatarIconTeam/1402.png",
     "AvatarCutinImgPath": "SpriteOutput/AvatarCutinFigures/1402.png",
     "AvatarCutinBgImgPath": "SpriteOutput/AvatarCutinBg/1402.png",
-    "AvatarCutinFrontImgPath": "SpriteOutput/AvatarDrawCard/1402.png",
-    "AvatarDropOffset": [
-      -44,
-      -134,
-      0.64,
-      -44,
-      -134,
-      0.64,
-      -44,
-      -134,
-      0.64
-    ],
-    "AvatarTrialOffset": [],
-    "PlayerCardOffset": [],
-    "AssistOffset": [],
-    "AssistBgOffset": [],
-    "AvatarSelfShowOffset": []
+    "AvatarCutinFrontImgPath": "SpriteOutput/AvatarDrawCard/1402.png"
   },
   "1403": {
     "AvatarID": 1403,
@@ -5302,23 +3690,7 @@
     "WaitingAvatarHeadIconPath": "SpriteOutput/AvatarIconTeam/1403.png",
     "AvatarCutinImgPath": "SpriteOutput/AvatarCutinFigures/1403.png",
     "AvatarCutinBgImgPath": "SpriteOutput/AvatarCutinBg/1403.png",
-    "AvatarCutinFrontImgPath": "SpriteOutput/AvatarDrawCard/1403.png",
-    "AvatarDropOffset": [
-      113,
-      26,
-      0.64,
-      113,
-      26,
-      0.64,
-      113,
-      26,
-      0.64
-    ],
-    "AvatarTrialOffset": [],
-    "PlayerCardOffset": [],
-    "AssistOffset": [],
-    "AssistBgOffset": [],
-    "AvatarSelfShowOffset": []
+    "AvatarCutinFrontImgPath": "SpriteOutput/AvatarDrawCard/1403.png"
   },
   "1404": {
     "AvatarID": 1404,
@@ -5376,23 +3748,7 @@
     "WaitingAvatarHeadIconPath": "SpriteOutput/AvatarIconTeam/1404.png",
     "AvatarCutinImgPath": "SpriteOutput/AvatarCutinFigures/1404.png",
     "AvatarCutinBgImgPath": "SpriteOutput/AvatarCutinBg/1404.png",
-    "AvatarCutinFrontImgPath": "SpriteOutput/AvatarDrawCard/1404.png",
-    "AvatarDropOffset": [
-      139,
-      74,
-      0.64,
-      139,
-      74,
-      0.64,
-      139,
-      74,
-      0.64
-    ],
-    "AvatarTrialOffset": [],
-    "PlayerCardOffset": [],
-    "AssistOffset": [],
-    "AssistBgOffset": [],
-    "AvatarSelfShowOffset": []
+    "AvatarCutinFrontImgPath": "SpriteOutput/AvatarDrawCard/1404.png"
   },
   "1405": {
     "AvatarID": 1405,
@@ -5451,23 +3807,7 @@
     "AvatarCutinFrontImgPath": "SpriteOutput/AvatarDrawCard/1405.png",
     "AvatarCutinIntroText": {
       "Hash": "2828277968786309879"
-    },
-    "AvatarDropOffset": [
-      0,
-      12,
-      0.63,
-      0,
-      12,
-      0.63,
-      0,
-      12,
-      0.63
-    ],
-    "AvatarTrialOffset": [],
-    "PlayerCardOffset": [],
-    "AssistOffset": [],
-    "AssistBgOffset": [],
-    "AvatarSelfShowOffset": []
+    }
   },
   "1406": {
     "AvatarID": 1406,
@@ -5523,23 +3863,7 @@
     "WaitingAvatarHeadIconPath": "SpriteOutput/AvatarIconTeam/1406.png",
     "AvatarCutinImgPath": "SpriteOutput/AvatarCutinFigures/1406.png",
     "AvatarCutinBgImgPath": "SpriteOutput/AvatarCutinBg/1406.png",
-    "AvatarCutinFrontImgPath": "SpriteOutput/AvatarDrawCard/1406.png",
-    "AvatarDropOffset": [
-      2,
-      33,
-      0.64,
-      2,
-      33,
-      0.64,
-      2,
-      33,
-      0.64
-    ],
-    "AvatarTrialOffset": [],
-    "PlayerCardOffset": [],
-    "AssistOffset": [],
-    "AssistBgOffset": [],
-    "AvatarSelfShowOffset": []
+    "AvatarCutinFrontImgPath": "SpriteOutput/AvatarDrawCard/1406.png"
   },
   "1407": {
     "AvatarID": 1407,
@@ -5596,23 +3920,7 @@
     "AvatarCutinFrontImgPath": "SpriteOutput/AvatarDrawCard/1407.png",
     "AvatarCutinIntroText": {
       "Hash": "12022188858628007171"
-    },
-    "AvatarDropOffset": [
-      36,
-      8,
-      0.64,
-      36,
-      8,
-      0.64,
-      36,
-      8,
-      0.64
-    ],
-    "AvatarTrialOffset": [],
-    "PlayerCardOffset": [],
-    "AssistOffset": [],
-    "AssistBgOffset": [],
-    "AvatarSelfShowOffset": []
+    }
   },
   "1408": {
     "AvatarID": 1408,
@@ -5672,23 +3980,7 @@
     "WaitingAvatarHeadIconPath": "SpriteOutput/AvatarIconTeam/1408.png",
     "AvatarCutinImgPath": "SpriteOutput/AvatarCutinFigures/1408.png",
     "AvatarCutinBgImgPath": "SpriteOutput/AvatarCutinBg/1408.png",
-    "AvatarCutinFrontImgPath": "SpriteOutput/AvatarDrawCard/1408.png",
-    "AvatarDropOffset": [
-      140,
-      -13,
-      0.64,
-      140,
-      -13,
-      0.64,
-      140,
-      -13,
-      0.64
-    ],
-    "AvatarTrialOffset": [],
-    "PlayerCardOffset": [],
-    "AssistOffset": [],
-    "AssistBgOffset": [],
-    "AvatarSelfShowOffset": []
+    "AvatarCutinFrontImgPath": "SpriteOutput/AvatarDrawCard/1408.png"
   },
   "1409": {
     "AvatarID": 1409,
@@ -5744,23 +4036,7 @@
     "WaitingAvatarHeadIconPath": "SpriteOutput/AvatarIconTeam/1409.png",
     "AvatarCutinImgPath": "SpriteOutput/AvatarCutinFigures/1409.png",
     "AvatarCutinBgImgPath": "SpriteOutput/AvatarCutinBg/1409.png",
-    "AvatarCutinFrontImgPath": "SpriteOutput/AvatarDrawCard/1409.png",
-    "AvatarDropOffset": [
-      2,
-      33,
-      0.64,
-      2,
-      33,
-      0.64,
-      2,
-      33,
-      0.64
-    ],
-    "AvatarTrialOffset": [],
-    "PlayerCardOffset": [],
-    "AssistOffset": [],
-    "AssistBgOffset": [],
-    "AvatarSelfShowOffset": []
+    "AvatarCutinFrontImgPath": "SpriteOutput/AvatarDrawCard/1409.png"
   },
   "1410": {
     "AvatarID": 1410,
@@ -5816,23 +4092,7 @@
     "WaitingAvatarHeadIconPath": "SpriteOutput/AvatarIconTeam/1410.png",
     "AvatarCutinImgPath": "SpriteOutput/AvatarCutinFigures/1410.png",
     "AvatarCutinBgImgPath": "SpriteOutput/AvatarCutinBg/1410.png",
-    "AvatarCutinFrontImgPath": "SpriteOutput/AvatarDrawCard/1410.png",
-    "AvatarDropOffset": [
-      175,
-      12,
-      0.63,
-      175,
-      12,
-      0.63,
-      175,
-      12,
-      0.63
-    ],
-    "AvatarTrialOffset": [],
-    "PlayerCardOffset": [],
-    "AssistOffset": [],
-    "AssistBgOffset": [],
-    "AvatarSelfShowOffset": []
+    "AvatarCutinFrontImgPath": "SpriteOutput/AvatarDrawCard/1410.png"
   },
   "1412": {
     "AvatarID": 1412,
@@ -5888,23 +4148,7 @@
     "WaitingAvatarHeadIconPath": "SpriteOutput/AvatarIconTeam/1412.png",
     "AvatarCutinImgPath": "SpriteOutput/AvatarCutinFigures/1412.png",
     "AvatarCutinBgImgPath": "SpriteOutput/AvatarCutinBg/1412.png",
-    "AvatarCutinFrontImgPath": "SpriteOutput/AvatarDrawCard/1412.png",
-    "AvatarDropOffset": [
-      57,
-      -50,
-      0.63,
-      57,
-      -50,
-      0.63,
-      57,
-      -50,
-      0.63
-    ],
-    "AvatarTrialOffset": [],
-    "PlayerCardOffset": [],
-    "AssistOffset": [],
-    "AssistBgOffset": [],
-    "AvatarSelfShowOffset": []
+    "AvatarCutinFrontImgPath": "SpriteOutput/AvatarDrawCard/1412.png"
   },
   "1413": {
     "AvatarID": 1413,
@@ -5961,23 +4205,7 @@
     "WaitingAvatarHeadIconPath": "SpriteOutput/AvatarIconTeam/1413.png",
     "AvatarCutinImgPath": "SpriteOutput/AvatarCutinFigures/1413.png",
     "AvatarCutinBgImgPath": "SpriteOutput/AvatarCutinBg/1413.png",
-    "AvatarCutinFrontImgPath": "SpriteOutput/AvatarDrawCard/1413.png",
-    "AvatarDropOffset": [
-      88,
-      -13,
-      0.63,
-      88,
-      -13,
-      0.63,
-      88,
-      -13,
-      0.63
-    ],
-    "AvatarTrialOffset": [],
-    "PlayerCardOffset": [],
-    "AssistOffset": [],
-    "AssistBgOffset": [],
-    "AvatarSelfShowOffset": []
+    "AvatarCutinFrontImgPath": "SpriteOutput/AvatarDrawCard/1413.png"
   },
   "1414": {
     "AvatarID": 1414,
@@ -6033,23 +4261,7 @@
     "WaitingAvatarHeadIconPath": "SpriteOutput/AvatarIconTeam/1414.png",
     "AvatarCutinImgPath": "SpriteOutput/AvatarCutinFigures/1414.png",
     "AvatarCutinBgImgPath": "SpriteOutput/AvatarCutinBg/1414.png",
-    "AvatarCutinFrontImgPath": "SpriteOutput/AvatarDrawCard/1414.png",
-    "AvatarDropOffset": [
-      126,
-      42,
-      0.63,
-      126,
-      42,
-      0.63,
-      126,
-      42,
-      0.63
-    ],
-    "AvatarTrialOffset": [],
-    "PlayerCardOffset": [],
-    "AssistOffset": [],
-    "AssistBgOffset": [],
-    "AvatarSelfShowOffset": []
+    "AvatarCutinFrontImgPath": "SpriteOutput/AvatarDrawCard/1414.png"
   },
   "1415": {
     "AvatarID": 1415,
@@ -6108,23 +4320,7 @@
     "WaitingAvatarHeadIconPath": "SpriteOutput/AvatarIconTeam/1415.png",
     "AvatarCutinImgPath": "SpriteOutput/AvatarCutinFigures/1415.png",
     "AvatarCutinBgImgPath": "SpriteOutput/AvatarCutinBg/1415.png",
-    "AvatarCutinFrontImgPath": "SpriteOutput/AvatarDrawCard/1415.png",
-    "AvatarDropOffset": [
-      0,
-      180,
-      0.61,
-      0,
-      180,
-      0.61,
-      0,
-      180,
-      0.61
-    ],
-    "AvatarTrialOffset": [],
-    "PlayerCardOffset": [],
-    "AssistOffset": [],
-    "AssistBgOffset": [],
-    "AvatarSelfShowOffset": []
+    "AvatarCutinFrontImgPath": "SpriteOutput/AvatarDrawCard/1415.png"
   },
   "1501": {
     "AvatarID": 1501,
@@ -6185,23 +4381,7 @@
     "WaitingAvatarHeadIconPath": "SpriteOutput/AvatarIconTeam/1501.png",
     "AvatarCutinImgPath": "SpriteOutput/AvatarCutinFigures/1501.png",
     "AvatarCutinBgImgPath": "SpriteOutput/AvatarCutinBg/1501.png",
-    "AvatarCutinFrontImgPath": "SpriteOutput/AvatarDrawCard/1501.png",
-    "AvatarDropOffset": [
-      51.6,
-      60.6,
-      0.58,
-      51.6,
-      60.6,
-      0.58,
-      51.6,
-      60.6,
-      0.58
-    ],
-    "AvatarTrialOffset": [],
-    "PlayerCardOffset": [],
-    "AssistOffset": [],
-    "AssistBgOffset": [],
-    "AvatarSelfShowOffset": []
+    "AvatarCutinFrontImgPath": "SpriteOutput/AvatarDrawCard/1501.png"
   },
   "1502": {
     "AvatarID": 1502,
@@ -6259,23 +4439,7 @@
     "WaitingAvatarHeadIconPath": "SpriteOutput/AvatarIconTeam/1502.png",
     "AvatarCutinImgPath": "SpriteOutput/AvatarCutinFigures/1502.png",
     "AvatarCutinBgImgPath": "SpriteOutput/AvatarCutinBg/1502.png",
-    "AvatarCutinFrontImgPath": "SpriteOutput/AvatarDrawCard/1502.png",
-    "AvatarDropOffset": [
-      43,
-      28,
-      0.66,
-      43,
-      28,
-      0.66,
-      43,
-      28,
-      0.66
-    ],
-    "AvatarTrialOffset": [],
-    "PlayerCardOffset": [],
-    "AssistOffset": [],
-    "AssistBgOffset": [],
-    "AvatarSelfShowOffset": []
+    "AvatarCutinFrontImgPath": "SpriteOutput/AvatarDrawCard/1502.png"
   },
   "1503": {
     "AvatarID": 1503,
@@ -6338,23 +4502,7 @@
     "AvatarCutinFrontImgPath": "SpriteOutput/AvatarDrawCard/1503.png",
     "AvatarCutinIntroText": {
       "Hash": "17593529551591114767"
-    },
-    "AvatarDropOffset": [
-      20,
-      35,
-      0.55,
-      20,
-      35,
-      0.55,
-      20,
-      35,
-      0.55
-    ],
-    "AvatarTrialOffset": [],
-    "PlayerCardOffset": [],
-    "AssistOffset": [],
-    "AssistBgOffset": [],
-    "AvatarSelfShowOffset": []
+    }
   },
   "1504": {
     "AvatarID": 1504,
@@ -6410,23 +4558,7 @@
     "WaitingAvatarHeadIconPath": "SpriteOutput/AvatarIconTeam/1504.png",
     "AvatarCutinImgPath": "SpriteOutput/AvatarCutinFigures/1504.png",
     "AvatarCutinBgImgPath": "SpriteOutput/AvatarCutinBg/1504.png",
-    "AvatarCutinFrontImgPath": "SpriteOutput/AvatarDrawCard/1504.png",
-    "AvatarDropOffset": [
-      -26.43,
-      -2.4,
-      0.5,
-      -26.43,
-      -2.4,
-      0.5,
-      -26.43,
-      -2.4,
-      0.5
-    ],
-    "AvatarTrialOffset": [],
-    "PlayerCardOffset": [],
-    "AssistOffset": [],
-    "AssistBgOffset": [],
-    "AvatarSelfShowOffset": []
+    "AvatarCutinFrontImgPath": "SpriteOutput/AvatarDrawCard/1504.png"
   },
   "1505": {
     "AvatarID": 1505,
@@ -6484,23 +4616,7 @@
     "WaitingAvatarHeadIconPath": "SpriteOutput/AvatarIconTeam/1505.png",
     "AvatarCutinImgPath": "SpriteOutput/AvatarCutinFigures/1505.png",
     "AvatarCutinBgImgPath": "SpriteOutput/AvatarCutinBg/1505.png",
-    "AvatarCutinFrontImgPath": "SpriteOutput/AvatarDrawCard/1505.png",
-    "AvatarDropOffset": [
-      -13.5,
-      22.72,
-      0.53,
-      -13.5,
-      22.72,
-      0.53,
-      -13.5,
-      22.72,
-      0.53
-    ],
-    "AvatarTrialOffset": [],
-    "PlayerCardOffset": [],
-    "AssistOffset": [],
-    "AssistBgOffset": [],
-    "AvatarSelfShowOffset": []
+    "AvatarCutinFrontImgPath": "SpriteOutput/AvatarDrawCard/1505.png"
   },
   "1506": {
     "AvatarID": 1506,
@@ -6566,23 +4682,7 @@
     "AvatarCutinFrontImgPath": "SpriteOutput/AvatarDrawCard/1506.png",
     "AvatarCutinIntroText": {
       "Hash": "4306139519370435283"
-    },
-    "AvatarDropOffset": [
-      21.16,
-      -25.2,
-      0.53,
-      21.16,
-      -25.2,
-      0.53,
-      21.16,
-      -25.2,
-      0.53
-    ],
-    "AvatarTrialOffset": [],
-    "PlayerCardOffset": [],
-    "AssistOffset": [],
-    "AssistBgOffset": [],
-    "AvatarSelfShowOffset": []
+    }
   },
   "1507": {
     "AvatarID": 1507,
@@ -6644,23 +4744,7 @@
     "AvatarCutinFrontImgPath": "SpriteOutput/AvatarDrawCard/1507.png",
     "AvatarCutinIntroText": {
       "Hash": "17333339091319619530"
-    },
-    "AvatarDropOffset": [
-      0,
-      34.6,
-      0.6,
-      0,
-      34.6,
-      0.6,
-      0,
-      34.6,
-      0.6
-    ],
-    "AvatarTrialOffset": [],
-    "PlayerCardOffset": [],
-    "AssistOffset": [],
-    "AssistBgOffset": [],
-    "AvatarSelfShowOffset": []
+    }
   },
   "1510": {
     "AvatarID": 1510,
@@ -6725,43 +4809,7 @@
     "AvatarCutinFrontImgPath": "SpriteOutput/AvatarDrawCard/1510.png",
     "AvatarCutinIntroText": {
       "Hash": "9619839565503429476"
-    },
-    "AvatarDropOffset": [
-      80,
-      -19,
-      0.64,
-      80,
-      -19,
-      0.64,
-      80,
-      -19,
-      0.64
-    ],
-    "AvatarTrialOffset": [
-      135.4,
-      24,
-      1
-    ],
-    "PlayerCardOffset": [
-      65.3,
-      102.2,
-      1.05
-    ],
-    "AssistOffset": [
-      62,
-      42,
-      1.3
-    ],
-    "AssistBgOffset": [
-      108,
-      12,
-      1
-    ],
-    "AvatarSelfShowOffset": [
-      -16,
-      26,
-      5
-    ]
+    }
   },
   "1511": {
     "AvatarID": 1511,
@@ -6820,23 +4868,7 @@
     "WaitingAvatarHeadIconPath": "SpriteOutput/AvatarIconTeam/1511.png",
     "AvatarCutinImgPath": "SpriteOutput/AvatarCutinFigures/1511.png",
     "AvatarCutinBgImgPath": "SpriteOutput/AvatarCutinBg/1511.png",
-    "AvatarCutinFrontImgPath": "SpriteOutput/AvatarDrawCard/1511.png",
-    "AvatarDropOffset": [
-      51,
-      48,
-      0.58,
-      51,
-      48,
-      0.58,
-      51,
-      48,
-      0.58
-    ],
-    "AvatarTrialOffset": [],
-    "PlayerCardOffset": [],
-    "AssistOffset": [],
-    "AssistBgOffset": [],
-    "AvatarSelfShowOffset": []
+    "AvatarCutinFrontImgPath": "SpriteOutput/AvatarDrawCard/1511.png"
   },
   "1512": {
     "AvatarID": 1512,
@@ -6892,23 +4924,7 @@
     "WaitingAvatarHeadIconPath": "SpriteOutput/AvatarIconTeam/1512.png",
     "AvatarCutinImgPath": "SpriteOutput/AvatarCutinFigures/1512.png",
     "AvatarCutinBgImgPath": "SpriteOutput/AvatarCutinBg/1512.png",
-    "AvatarCutinFrontImgPath": "SpriteOutput/AvatarDrawCard/1512.png",
-    "AvatarDropOffset": [
-      0,
-      0,
-      0.55,
-      0,
-      0,
-      0.55,
-      0,
-      0,
-      0.55
-    ],
-    "AvatarTrialOffset": [],
-    "PlayerCardOffset": [],
-    "AssistOffset": [],
-    "AssistBgOffset": [],
-    "AvatarSelfShowOffset": []
+    "AvatarCutinFrontImgPath": "SpriteOutput/AvatarDrawCard/1512.png"
   },
   "1513": {
     "AvatarID": 1513,
@@ -6967,23 +4983,7 @@
     "WaitingAvatarHeadIconPath": "SpriteOutput/AvatarIconTeam/1513.png",
     "AvatarCutinImgPath": "SpriteOutput/AvatarCutinFigures/1513.png",
     "AvatarCutinBgImgPath": "SpriteOutput/AvatarCutinBg/1513.png",
-    "AvatarCutinFrontImgPath": "SpriteOutput/AvatarDrawCard/1513.png",
-    "AvatarDropOffset": [
-      -70,
-      70,
-      0.48,
-      -70,
-      70,
-      0.48,
-      -70,
-      70,
-      0.48
-    ],
-    "AvatarTrialOffset": [],
-    "PlayerCardOffset": [],
-    "AssistOffset": [],
-    "AssistBgOffset": [],
-    "AvatarSelfShowOffset": []
+    "AvatarCutinFrontImgPath": "SpriteOutput/AvatarDrawCard/1513.png"
   },
   "8001": {
     "AvatarID": 8001,
@@ -7044,31 +5044,7 @@
     "AvatarCutinFrontImgPath": "SpriteOutput/AvatarDrawCard/8001.png",
     "AvatarCutinIntroText": {
       "Hash": "2021220024962210302"
-    },
-    "AvatarDropOffset": [
-      0,
-      0,
-      1,
-      0,
-      0,
-      1,
-      0,
-      0,
-      1
-    ],
-    "AvatarTrialOffset": [],
-    "PlayerCardOffset": [
-      73,
-      -76,
-      0.95
-    ],
-    "AssistOffset": [
-      63.8,
-      -76.5,
-      1.3
-    ],
-    "AssistBgOffset": [],
-    "AvatarSelfShowOffset": []
+    }
   },
   "8002": {
     "AvatarID": 8002,
@@ -7129,31 +5105,7 @@
     "AvatarCutinFrontImgPath": "SpriteOutput/AvatarDrawCard/8002.png",
     "AvatarCutinIntroText": {
       "Hash": "17748756880574087670"
-    },
-    "AvatarDropOffset": [
-      0,
-      0,
-      1,
-      0,
-      0,
-      1,
-      0,
-      0,
-      1
-    ],
-    "AvatarTrialOffset": [],
-    "PlayerCardOffset": [
-      86,
-      -97,
-      0.9
-    ],
-    "AssistOffset": [
-      30.5,
-      -90,
-      1.3
-    ],
-    "AssistBgOffset": [],
-    "AvatarSelfShowOffset": []
+    }
   },
   "8003": {
     "AvatarID": 8003,
@@ -7213,31 +5165,7 @@
     "AvatarCutinFrontImgPath": "SpriteOutput/AvatarDrawCard/8003.png",
     "AvatarCutinIntroText": {
       "Hash": "10578871226263943560"
-    },
-    "AvatarDropOffset": [
-      0,
-      0,
-      1,
-      0,
-      0,
-      1,
-      0,
-      0,
-      1
-    ],
-    "AvatarTrialOffset": [],
-    "PlayerCardOffset": [
-      28,
-      43,
-      1.1
-    ],
-    "AssistOffset": [
-      10,
-      18,
-      1.35
-    ],
-    "AssistBgOffset": [],
-    "AvatarSelfShowOffset": []
+    }
   },
   "8004": {
     "AvatarID": 8004,
@@ -7297,31 +5225,7 @@
     "AvatarCutinFrontImgPath": "SpriteOutput/AvatarDrawCard/8004.png",
     "AvatarCutinIntroText": {
       "Hash": "6259004561578425684"
-    },
-    "AvatarDropOffset": [
-      0,
-      0,
-      1,
-      0,
-      0,
-      1,
-      0,
-      0,
-      1
-    ],
-    "AvatarTrialOffset": [],
-    "PlayerCardOffset": [
-      -27,
-      49,
-      1
-    ],
-    "AssistOffset": [
-      18,
-      -7,
-      1.4
-    ],
-    "AssistBgOffset": [],
-    "AvatarSelfShowOffset": []
+    }
   },
   "8005": {
     "AvatarID": 8005,
@@ -7377,13 +5281,7 @@
     "WaitingAvatarHeadIconPath": "SpriteOutput/AvatarIconTeam/8005.png",
     "AvatarCutinImgPath": "SpriteOutput/AvatarCutinFigures/8005.png",
     "AvatarCutinBgImgPath": "SpriteOutput/AvatarCutinBg/8005.png",
-    "AvatarCutinFrontImgPath": "SpriteOutput/AvatarDrawCard/8005.png",
-    "AvatarDropOffset": [],
-    "AvatarTrialOffset": [],
-    "PlayerCardOffset": [],
-    "AssistOffset": [],
-    "AssistBgOffset": [],
-    "AvatarSelfShowOffset": []
+    "AvatarCutinFrontImgPath": "SpriteOutput/AvatarDrawCard/8005.png"
   },
   "8006": {
     "AvatarID": 8006,
@@ -7439,13 +5337,7 @@
     "WaitingAvatarHeadIconPath": "SpriteOutput/AvatarIconTeam/8006.png",
     "AvatarCutinImgPath": "SpriteOutput/AvatarCutinFigures/8006.png",
     "AvatarCutinBgImgPath": "SpriteOutput/AvatarCutinBg/8006.png",
-    "AvatarCutinFrontImgPath": "SpriteOutput/AvatarDrawCard/8006.png",
-    "AvatarDropOffset": [],
-    "AvatarTrialOffset": [],
-    "PlayerCardOffset": [],
-    "AssistOffset": [],
-    "AssistBgOffset": [],
-    "AvatarSelfShowOffset": []
+    "AvatarCutinFrontImgPath": "SpriteOutput/AvatarDrawCard/8006.png"
   },
   "8007": {
     "AvatarID": 8007,
@@ -7503,13 +5395,7 @@
     "WaitingAvatarHeadIconPath": "SpriteOutput/AvatarIconTeam/8007.png",
     "AvatarCutinImgPath": "SpriteOutput/AvatarCutinFigures/8007.png",
     "AvatarCutinBgImgPath": "SpriteOutput/AvatarCutinBg/8007.png",
-    "AvatarCutinFrontImgPath": "SpriteOutput/AvatarDrawCard/8007.png",
-    "AvatarDropOffset": [],
-    "AvatarTrialOffset": [],
-    "PlayerCardOffset": [],
-    "AssistOffset": [],
-    "AssistBgOffset": [],
-    "AvatarSelfShowOffset": []
+    "AvatarCutinFrontImgPath": "SpriteOutput/AvatarDrawCard/8007.png"
   },
   "8008": {
     "AvatarID": 8008,
@@ -7567,13 +5453,7 @@
     "WaitingAvatarHeadIconPath": "SpriteOutput/AvatarIconTeam/8008.png",
     "AvatarCutinImgPath": "SpriteOutput/AvatarCutinFigures/8008.png",
     "AvatarCutinBgImgPath": "SpriteOutput/AvatarCutinBg/8008.png",
-    "AvatarCutinFrontImgPath": "SpriteOutput/AvatarDrawCard/8008.png",
-    "AvatarDropOffset": [],
-    "AvatarTrialOffset": [],
-    "PlayerCardOffset": [],
-    "AssistOffset": [],
-    "AssistBgOffset": [],
-    "AvatarSelfShowOffset": []
+    "AvatarCutinFrontImgPath": "SpriteOutput/AvatarDrawCard/8008.png"
   },
   "8009": {
     "AvatarID": 8009,
@@ -7631,13 +5511,7 @@
     "WaitingAvatarHeadIconPath": "SpriteOutput/AvatarIconTeam/8009.png",
     "AvatarCutinImgPath": "SpriteOutput/AvatarCutinFigures/8009.png",
     "AvatarCutinBgImgPath": "SpriteOutput/AvatarCutinBg/8009.png",
-    "AvatarCutinFrontImgPath": "SpriteOutput/AvatarDrawCard/8009.png",
-    "AvatarDropOffset": [],
-    "AvatarTrialOffset": [],
-    "PlayerCardOffset": [],
-    "AssistOffset": [],
-    "AssistBgOffset": [],
-    "AvatarSelfShowOffset": []
+    "AvatarCutinFrontImgPath": "SpriteOutput/AvatarDrawCard/8009.png"
   },
   "8010": {
     "AvatarID": 8010,
@@ -7695,12 +5569,6 @@
     "WaitingAvatarHeadIconPath": "SpriteOutput/AvatarIconTeam/8010.png",
     "AvatarCutinImgPath": "SpriteOutput/AvatarCutinFigures/8010.png",
     "AvatarCutinBgImgPath": "SpriteOutput/AvatarCutinBg/8010.png",
-    "AvatarCutinFrontImgPath": "SpriteOutput/AvatarDrawCard/8010.png",
-    "AvatarDropOffset": [],
-    "AvatarTrialOffset": [],
-    "PlayerCardOffset": [],
-    "AssistOffset": [],
-    "AssistBgOffset": [],
-    "AvatarSelfShowOffset": []
+    "AvatarCutinFrontImgPath": "SpriteOutput/AvatarDrawCard/8010.png"
   }
 }

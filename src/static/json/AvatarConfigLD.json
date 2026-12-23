@@ -36,6 +36,7 @@
       101408
     ],
     "AvatarBaseType": "Warrior",
+    "SubAvatarTypeList": [],
     "DefaultAvatarModelPath": "Characters/CharacterPrefabs/Avatar/Saber_00/Avatar_Saber_00.prefab",
     "DefaultAvatarHeadIconPath": "SpriteOutput/AvatarIcon/Avatar/1014.png",
     "AvatarSideIconPath": "SpriteOutput/AvatarRoundIcon/Avatar/1014.png",
@@ -56,39 +57,7 @@
     "AvatarCutinFrontImgPath": "SpriteOutput/AvatarDrawCard/1014.png",
     "AvatarCutinIntroText": {
       "Hash": "4799067612581879871"
-    },
-    "AvatarDropOffset": [
-      134,
-      2,
-      0.64,
-      134,
-      2,
-      0.64,
-      134,
-      2,
-      0.64
-    ],
-    "AvatarTrialOffset": [],
-    "PlayerCardOffset": [
-      82,
-      -84,
-      0.77
-    ],
-    "AssistOffset": [
-      70,
-      -72,
-      1.1
-    ],
-    "AssistBgOffset": [
-      108,
-      -300,
-      1
-    ],
-    "AvatarSelfShowOffset": [
-      0,
-      -100,
-      5
-    ]
+    }
   },
   "1015": {
     "AvatarID": 1015,
@@ -127,6 +96,7 @@
       101509
     ],
     "AvatarBaseType": "Rogue",
+    "SubAvatarTypeList": [],
     "DefaultAvatarModelPath": "Characters/CharacterPrefabs/Avatar/Archer_00/Avatar_Archer_00.prefab",
     "DefaultAvatarHeadIconPath": "SpriteOutput/AvatarIcon/Avatar/1015.png",
     "AvatarSideIconPath": "SpriteOutput/AvatarRoundIcon/Avatar/1015.png",
@@ -147,39 +117,7 @@
     "AvatarCutinFrontImgPath": "SpriteOutput/AvatarDrawCard/1015.png",
     "AvatarCutinIntroText": {
       "Hash": "7434233205966059744"
-    },
-    "AvatarDropOffset": [
-      45,
-      33,
-      0.64,
-      45,
-      33,
-      0.64,
-      45,
-      33,
-      0.64
-    ],
-    "AvatarTrialOffset": [],
-    "PlayerCardOffset": [
-      82,
-      -84,
-      0.77
-    ],
-    "AssistOffset": [
-      70,
-      -72,
-      1.1
-    ],
-    "AssistBgOffset": [
-      108,
-      -300,
-      1
-    ],
-    "AvatarSelfShowOffset": [
-      0,
-      -100,
-      5
-    ]
+    }
   },
   "1508": {
     "AvatarID": 1508,
@@ -219,6 +157,7 @@
       150809
     ],
     "AvatarBaseType": "Mage",
+    "SubAvatarTypeList": [],
     "DefaultAvatarModelPath": "Characters/CharacterPrefabs/Avatar/TohsakaRin_00/Avatar_TohsakaRin_00.prefab",
     "DefaultAvatarHeadIconPath": "SpriteOutput/AvatarIcon/Avatar/1508.png",
     "AvatarSideIconPath": "SpriteOutput/AvatarRoundIcon/Avatar/1508.png",
@@ -239,39 +178,7 @@
     "AvatarCutinFrontImgPath": "SpriteOutput/AvatarDrawCard/1508.png",
     "AvatarCutinIntroText": {
       "Hash": "14070421952273595107"
-    },
-    "AvatarDropOffset": [
-      18,
-      49,
-      0.5,
-      18,
-      49,
-      0.5,
-      18,
-      49,
-      0.5
-    ],
-    "AvatarTrialOffset": [],
-    "PlayerCardOffset": [
-      82,
-      -84,
-      0.77
-    ],
-    "AssistOffset": [
-      70,
-      -72,
-      1.1
-    ],
-    "AssistBgOffset": [
-      108,
-      -300,
-      1
-    ],
-    "AvatarSelfShowOffset": [
-      0,
-      -100,
-      5
-    ]
+    }
   },
   "1509": {
     "AvatarID": 1509,
@@ -311,6 +218,7 @@
       150909
     ],
     "AvatarBaseType": "Warrior",
+    "SubAvatarTypeList": [],
     "DefaultAvatarModelPath": "Characters/CharacterPrefabs/Avatar/Gilgamesh_00/Avatar_Gilgamesh_00.prefab",
     "DefaultAvatarHeadIconPath": "SpriteOutput/AvatarIcon/Avatar/1509.png",
     "AvatarSideIconPath": "SpriteOutput/AvatarRoundIcon/Avatar/1509.png",
@@ -331,38 +239,133 @@
     "AvatarCutinFrontImgPath": "SpriteOutput/AvatarDrawCard/1509.png",
     "AvatarCutinIntroText": {
       "Hash": "6613018480354036537"
+    }
+  },
+  "1514": {
+    "AvatarID": 1514,
+    "AvatarName": {
+      "Hash": "1369939012938068405"
     },
-    "AvatarDropOffset": [
-      -13,
-      11,
-      0.54,
-      -13,
-      11,
-      0.54,
-      -13,
-      11,
-      0.54
+    "AvatarFullName": {
+      "Hash": "11463240297445757031"
+    },
+    "AdventurePlayerID": 1514,
+    "AvatarVOTag": "ellen",
+    "Rarity": "CombatPowerAvatarRarityType5",
+    "JsonPath": "Config/ConfigCharacter/Avatar/Avatar_Ellen_00_Config.json",
+    "DamageType": "Ice",
+    "SPNeed": {
+      "Value": 240
+    },
+    "ExpGroup": 1,
+    "MaxPromotion": 6,
+    "MaxRank": 6,
+    "RankIDList": [
+      151401,
+      151402,
+      151403,
+      151404,
+      151405,
+      151406
     ],
-    "AvatarTrialOffset": [],
-    "PlayerCardOffset": [
-      82,
-      -84,
-      0.77
+    "SkillList": [
+      151401,
+      151402,
+      151403,
+      151404,
+      151405,
+      151406,
+      151407,
+      151408,
+      151410,
+      151412,
+      151418
     ],
-    "AssistOffset": [
-      70,
-      -72,
-      1.1
+    "AvatarBaseType": "Warrior",
+    "SubAvatarTypeList": [],
+    "DefaultAvatarModelPath": "Characters/CharacterPrefabs/Avatar/Ellen_00/Avatar_Ellen_00.prefab",
+    "DefaultAvatarHeadIconPath": "SpriteOutput/AvatarIcon/Avatar/1514.png",
+    "AvatarSideIconPath": "SpriteOutput/AvatarRoundIcon/Avatar/1514.png",
+    "AvatarMiniIconPath": "SpriteOutput/AvatarMiniIcon/1514.png",
+    "AvatarGachaResultImgPath": "SpriteOutput/AvatarDrawCardResult/1514.png",
+    "ActionAvatarHeadIconPath": "SpriteOutput/AvatarIconTeam/1514B.png",
+    "UltraSkillCutInPrefabPath": "UI/Battle/UltraSkillCutIn/Avatar/UltraSkillCutIn_1514.prefab",
+    "UIAvatarModelPath": "Characters/CharacterPrefabs/Manikin/Avatar/Ellen_00/Manikin_Avatar_Maid_Ellen_00.prefab",
+    "ManikinJsonPath": "Config/ConfigCharacter/Manikin/Avatar/Manikin_Avatar_Ellen_00_Config.json",
+    "AIPath": "Config/ConfigAI/ComplexSkillAIGlobalGroup/Avatar/Avatar_Ellen_00_ComplexSkillAI.json",
+    "SkilltreePrefabPath": "UI/Avatar/Widget/WarriorSkillTreeGroup.prefab",
+    "DamageTypeResistance": [],
+    "Release": true,
+    "SideAvatarHeadIconPath": "SpriteOutput/AvatarIconTeam/1514.png",
+    "WaitingAvatarHeadIconPath": "SpriteOutput/AvatarIconTeam/1514.png",
+    "AvatarCutinImgPath": "SpriteOutput/AvatarCutinFigures/1514.png",
+    "AvatarCutinBgImgPath": "SpriteOutput/AvatarCutinBg/1514.png",
+    "AvatarCutinFrontImgPath": "SpriteOutput/AvatarDrawCard/1514.png",
+    "AvatarCutinIntroText": {
+      "Hash": "16975132488791558231"
+    }
+  },
+  "1515": {
+    "AvatarID": 1515,
+    "AvatarName": {
+      "Hash": "8613438468391436131"
+    },
+    "AvatarFullName": {
+      "Hash": "11109820419527466411"
+    },
+    "AdventurePlayerID": 1515,
+    "AvatarVOTag": "astra",
+    "Rarity": "CombatPowerAvatarRarityType5",
+    "JsonPath": "Config/ConfigCharacter/Avatar/Avatar_Astra_00_Config.json",
+    "DamageType": "Quantum",
+    "SPNeed": {
+      "Value": 240
+    },
+    "ExpGroup": 1,
+    "MaxPromotion": 6,
+    "MaxRank": 6,
+    "RankIDList": [
+      151501,
+      151502,
+      151503,
+      151504,
+      151505,
+      151506
     ],
-    "AssistBgOffset": [
-      108,
-      -300,
-      1
+    "SkillList": [
+      151501,
+      151502,
+      151503,
+      151504,
+      151505,
+      151506,
+      151507,
+      151508,
+      151510,
+      151512
     ],
-    "AvatarSelfShowOffset": [
-      0,
-      -100,
-      5
-    ]
+    "AvatarBaseType": "Shaman",
+    "SubAvatarTypeList": [],
+    "DefaultAvatarModelPath": "Characters/CharacterPrefabs/Avatar/Astra_00/Avatar_Astra_00.prefab",
+    "DefaultAvatarHeadIconPath": "SpriteOutput/AvatarIcon/Avatar/1515.png",
+    "AvatarSideIconPath": "SpriteOutput/AvatarRoundIcon/Avatar/1515.png",
+    "AvatarMiniIconPath": "SpriteOutput/AvatarMiniIcon/1515.png",
+    "AvatarGachaResultImgPath": "SpriteOutput/AvatarDrawCardResult/1515.png",
+    "ActionAvatarHeadIconPath": "SpriteOutput/AvatarIconTeam/1515B.png",
+    "UltraSkillCutInPrefabPath": "UI/Battle/UltraSkillCutIn/Avatar/UltraSkillCutIn_1515.prefab",
+    "UIAvatarModelPath": "Characters/CharacterPrefabs/Manikin/Avatar/Astra_00/Manikin_Avatar_Lady_Astra_00.prefab",
+    "ManikinJsonPath": "Config/ConfigCharacter/Manikin/Avatar/Manikin_Avatar_Astra_00_Config.json",
+    "AIPath": "Config/ConfigAI/ComplexSkillAIGlobalGroup/Avatar/Avatar_Astra_00_ComplexSkillAI.json",
+    "SkilltreePrefabPath": "UI/Avatar/Widget/ShamanSkillTreeGroup.prefab",
+    "DamageTypeResistance": [],
+    "Release": true,
+    "SideAvatarHeadIconPath": "SpriteOutput/AvatarIconTeam/1515.png",
+    "WaitingAvatarHeadIconPath": "SpriteOutput/AvatarIconTeam/1515.png",
+    "AvatarCutinImgPath": "SpriteOutput/AvatarCutinFigures/1515.png",
+    "AvatarCutinBgImgPath": "SpriteOutput/AvatarCutinBg/1515.png",
+    "AvatarCutinFrontImgPath": "SpriteOutput/AvatarDrawCard/1515.png",
+    "AvatarCutinIntroText": {
+      "Hash": "3766727064210609248"
+    }
   }
 }
